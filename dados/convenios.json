@@ -9387,15 +9387,15 @@
   "ValorDesembolsado": 3000000.0,
   "ValorIngressoContrapartida": 1500000.0,
   "ValorRendimentoAplicacao": null,
-  "ValorSaldoRemanTesouro": null,
-  "ValorSaldoRemanConvenente": null,
+  "ValorSaldoRemanTesouro": 802876.59,
+  "ValorSaldoRemanConvenente": 401438.3,
   "ValorSaldoConta": 1204314.89,
   "OperaOBTV": true,
   "QtdTA": 1,
   "QtdProrroga": 3,
   "DataUltimoDesembolso": "2022-08-29",
   "AvisoDados": null,
-  "HashAPI": "ad1a449f3f86f98cdaa5da38c9fffb8753c89d0c"
+  "HashAPI": "f3e01142faf6797b3ca898807442e4628992bd85"
  },
  {
   "Title": "795736",
@@ -12900,7 +12900,7 @@
   "ValorContrapartida": 4000000.0,
   "ValorEmpenhado": 8000000.0,
   "ValorDesembolsado": 5790880.0,
-  "ValorIngressoContrapartida": 1597192.51,
+  "ValorIngressoContrapartida": 1613990.29,
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
@@ -12910,7 +12910,7 @@
   "QtdProrroga": 1,
   "DataUltimoDesembolso": "2025-12-09",
   "AvisoDados": null,
-  "HashAPI": "0ff80d56d42653104c22e820036046ea68f260c7"
+  "HashAPI": "e7a860ca26fc0350c9c5a8dd6ff87ec325ca3b58"
  },
  {
   "Title": "967827",
