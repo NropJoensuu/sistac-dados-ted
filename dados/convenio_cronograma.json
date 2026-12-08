@@ -16302,10 +16302,10 @@
   "Responsavel": "Concedente",
   "DataPrevista": "2026-11-30",
   "Valor": 2649610.76,
-  "Situacao": "Em aberto",
-  "DataQuitacao": null,
+  "Situacao": "Quitada",
+  "DataQuitacao": "2026-12-07",
   "AvisoDados": null,
-  "HashAPI": "4626ed92e88a170d95869ac088bb0c0f5b5e7d72"
+  "HashAPI": "6a0b9a363cefc03a69280acd56f04d7ab7afeb59"
  },
  {
   "Title": "7AAJHM-Concedente-2",

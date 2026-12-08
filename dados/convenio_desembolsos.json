@@ -21190,5 +21190,17 @@
   "NumerosEmpenho": "2024NE010573",
   "AvisoDados": null,
   "HashAPI": "bbeaf3942c9da9d70112102a1fdb975ff100ea4f"
+ },
+ {
+  "Title": "422295",
+  "NumeroConvenio": "7AAJHM",
+  "DataDesembolso": "2026-12-07",
+  "NumeroOB": "2026OB039833",
+  "UGEmitente": "364102",
+  "Observacao": "PI NE0000GPCS3 SLR 795077/2026 PROC 630004/2026-9 PROC SEI 01300.004212/2026-91, FONTE 1000A005E7, TED 1AAEND, REFERENTE AO PAGAMENTO DOS RECURSOS DO CONVÊNIO 7AAJHM.",
+  "Valor": 2649610.76,
+  "NumerosEmpenho": "2026NE007902",
+  "AvisoDados": null,
+  "HashAPI": "bd854f22b6f18c0ad707efbedca449229d8c9b60"
  }
 ]
