@@ -21202,5 +21202,41 @@
   "NumerosEmpenho": "2026NE007902",
   "AvisoDados": null,
   "HashAPI": "bd854f22b6f18c0ad707efbedca449229d8c9b60"
+ },
+ {
+  "Title": "423214",
+  "NumeroConvenio": "968000",
+  "DataDesembolso": "2026-12-09",
+  "NumeroOB": "2026OB040159",
+  "UGEmitente": "364102",
+  "Observacao": "PI 10158 SLR 639166/2025 PROC 630006/2025-3 PROC SEI 01300.006099/2024-17, FONTE 1001A0035A, TED 962272, REFERENTE AO PAGAMENTOS DOS RECURSOS DO CONVÊNIO 968000/2024.",
+  "Valor": 1000000.0,
+  "NumerosEmpenho": "2024NE008456",
+  "AvisoDados": null,
+  "HashAPI": "8c585a1501f06c730e25f575a364c78ffeff67b5"
+ },
+ {
+  "Title": "423215",
+  "NumeroConvenio": "968000",
+  "DataDesembolso": "2026-12-09",
+  "NumeroOB": "2026OB040160",
+  "UGEmitente": "364102",
+  "Observacao": "PI 10158 SLR 639166/2025 PROC 630006/2025-3 PROC SEI 01300.006099/2024-17, FONTE 1001A0035A, TED 962272, REFERENTE AO PAGAMENTOS DOS RECURSOS DO CONVÊNIO 968000/2024.",
+  "Valor": 92000.0,
+  "NumerosEmpenho": "2024NE008455",
+  "AvisoDados": null,
+  "HashAPI": "40829e86795df25821892b832c3ca65dc14f8dbd"
+ },
+ {
+  "Title": "423216",
+  "NumeroConvenio": "967718",
+  "DataDesembolso": "2026-12-09",
+  "NumeroOB": "2026OB040161",
+  "UGEmitente": "364102",
+  "Observacao": "PI 10158 SLR 639985/2025 PROC 630021/2025-2 PROC SEI 01300.006111/2024-93, FONTE 1001A0035A, TED 962272, REFERENTE AO PAGAMENTO DOS RECURSOS DO CONVÊNIO 967718/2024.",
+  "Valor": 908000.0,
+  "NumerosEmpenho": "2024NE008112",
+  "AvisoDados": null,
+  "HashAPI": "7d10338e5c18c7256a11ae984ca6dfc672105194"
  }
 ]
