@@ -5319,13 +5319,13 @@
   "ValorRendimentoAplicacao": 264964.17,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 339976.28,
+  "ValorSaldoConta": 340109.04,
   "OperaOBTV": false,
   "QtdTA": 6,
   "QtdProrroga": 2,
   "DataUltimoDesembolso": "2019-12-31",
   "AvisoDados": null,
-  "HashAPI": "e27a2ba6b59a6319cb81cfd87cb6e158c01c64d6"
+  "HashAPI": "373da1d0d37735609d1967469b76931ef63ac163"
  },
  {
   "Title": "748762",
@@ -7539,13 +7539,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 4023443.18,
+  "ValorSaldoConta": 4024579.86,
   "OperaOBTV": true,
   "QtdTA": 2,
   "QtdProrroga": 2,
   "DataUltimoDesembolso": "2022-08-25",
   "AvisoDados": null,
-  "HashAPI": "b249dc770396d394a890af71becaeeaf7c5a8930"
+  "HashAPI": "4aaf6d6da1f96075543c2e6c20581264b8abf8d4"
  },
  {
   "Title": "794017",
@@ -7576,13 +7576,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 810314.99,
+  "ValorSaldoConta": 810631.45,
   "OperaOBTV": true,
   "QtdTA": 2,
   "QtdProrroga": 1,
   "DataUltimoDesembolso": "2016-07-18",
   "AvisoDados": null,
-  "HashAPI": "969acecd13d66f151c01b4596617cc5fa29bcbdc"
+  "HashAPI": "2107cbb7dee25833e92771aa328bd0ef9c7b825b"
  },
  {
   "Title": "794021",
@@ -7761,13 +7761,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 2200584.26,
+  "ValorSaldoConta": 2201443.67,
   "OperaOBTV": true,
   "QtdTA": 3,
   "QtdProrroga": 3,
   "DataUltimoDesembolso": "2023-05-09",
   "AvisoDados": null,
-  "HashAPI": "5b09b91f62f675af42008b49f431d59ea0bf635f"
+  "HashAPI": "588fd2829577438a64bab98c05d045abe8a840e7"
  },
  {
   "Title": "794032",
@@ -8057,13 +8057,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 9231693.13,
+  "ValorSaldoConta": 9235298.44,
   "OperaOBTV": true,
   "QtdTA": 4,
   "QtdProrroga": 2,
   "DataUltimoDesembolso": "2022-09-26",
   "AvisoDados": null,
-  "HashAPI": "3217a69d83bc2d664fa30584f15a1003aebfb296"
+  "HashAPI": "ffc140be3d8d3c8dfd4e18c3bc866d3edf62f7ec"
  },
  {
   "Title": "794076",
@@ -8760,13 +8760,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 21143996.82,
+  "ValorSaldoConta": 21152254.31,
   "OperaOBTV": true,
   "QtdTA": 7,
   "QtdProrroga": 2,
   "DataUltimoDesembolso": "2016-06-07",
   "AvisoDados": null,
-  "HashAPI": "74fc84c4dc758a1bd7dae2ad7ede88801a8d255b"
+  "HashAPI": "afd7dbb2100e0e6f764b66be7c819a8a0d61c423"
  },
  {
   "Title": "794801",
@@ -9019,13 +9019,13 @@
   "ValorRendimentoAplicacao": 23820.0,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 1072963.9,
+  "ValorSaldoConta": 1073382.94,
   "OperaOBTV": true,
   "QtdTA": 3,
   "QtdProrroga": 2,
   "DataUltimoDesembolso": "2022-07-22",
   "AvisoDados": null,
-  "HashAPI": "17a2cc8b4b6c13eb0a97acfd49af08a5676ef2b2"
+  "HashAPI": "d6d16b32762d374bd6db77ba18d43510c83bf631"
  },
  {
   "Title": "795206",
@@ -9093,13 +9093,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 301463.36,
+  "ValorSaldoConta": 301581.08,
   "OperaOBTV": true,
   "QtdTA": 4,
   "QtdProrroga": 2,
   "DataUltimoDesembolso": "2026-05-21",
   "AvisoDados": null,
-  "HashAPI": "84c5008c986a6df6e85356eb8b288c58c9e0e155"
+  "HashAPI": "08d2e9a380d7b26c69ab2e06f96de146b0de0685"
  },
  {
   "Title": "795214",
@@ -9352,13 +9352,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 295738.35,
+  "ValorSaldoConta": 295864.99,
   "OperaOBTV": true,
   "QtdTA": 3,
   "QtdProrroga": 4,
   "DataUltimoDesembolso": "2022-09-22",
   "AvisoDados": null,
-  "HashAPI": "cb6772b8a68d5ece5c35b47d7b0905d3ff141319"
+  "HashAPI": "6f70bab917fa00612d3984abcb65bc0c0a3fe994"
  },
  {
   "Title": "795257",
@@ -9574,13 +9574,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 776539.14,
+  "ValorSaldoConta": 776842.41,
   "OperaOBTV": true,
   "QtdTA": 1,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-08-05",
   "AvisoDados": null,
-  "HashAPI": "ed4191f1d6ebbf096225e13dcd75c465a8a42249"
+  "HashAPI": "a4ba4be289d30fa7cf39382b63a7f84dfd8e7412"
  },
  {
   "Title": "7AAHEN",
@@ -9648,13 +9648,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 605584.5,
+  "ValorSaldoConta": 605821.01,
   "OperaOBTV": true,
   "QtdTA": 1,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-10-27",
   "AvisoDados": null,
-  "HashAPI": "265a17b401f4344c0b0976f0d9bfb86d7d278ee3"
+  "HashAPI": "cfde94f178affbcb10eb80c77eb4ba14d4203bb2"
  },
  {
   "Title": "7AAJHM",
@@ -9685,13 +9685,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 2650637.11,
+  "ValorSaldoConta": 2651672.28,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-12-07",
   "AvisoDados": null,
-  "HashAPI": "eb83d0f735aa96e1bc162d9f3ff40447a4e35ab5"
+  "HashAPI": "521b05bbea172b790ca95f6bd6ed5ccfd09c4ce2"
  },
  {
   "Title": "802122",
@@ -11054,13 +11054,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 242667.27,
+  "ValorSaldoConta": 242762.04,
   "OperaOBTV": true,
   "QtdTA": 1,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2020-12-02",
   "AvisoDados": null,
-  "HashAPI": "908c229f6b85ac5a46c62b8afeb166e10d23bf44"
+  "HashAPI": "5bd5ed1f66bea2d1226fa38be282394f26e8dfec"
  },
  {
   "Title": "873477",
@@ -11905,13 +11905,13 @@
   "ValorRendimentoAplicacao": 108763.5,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 312091.05,
+  "ValorSaldoConta": 312212.94,
   "OperaOBTV": true,
   "QtdTA": 2,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2022-12-21",
   "AvisoDados": null,
-  "HashAPI": "492ea7346c58964abcf6d64adc376a08a68a8cce"
+  "HashAPI": "b0777cc8c132d3e4063cdaef9c68c10d9429d996"
  },
  {
   "Title": "911386",
@@ -11979,13 +11979,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 218312.13,
+  "ValorSaldoConta": 218408.23,
   "OperaOBTV": true,
   "QtdTA": 2,
   "QtdProrroga": 1,
   "DataUltimoDesembolso": "2023-08-21",
   "AvisoDados": null,
-  "HashAPI": "56afe614f3320acc4f5f242afb3fa0bd5a46039d"
+  "HashAPI": "1b702a1e4a3e3559a279925ddb637d870ed7cddc"
  },
  {
   "Title": "928394",
@@ -12164,13 +12164,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 27040.75,
+  "ValorSaldoConta": 27051.31,
   "OperaOBTV": true,
   "QtdTA": 1,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2024-12-13",
   "AvisoDados": null,
-  "HashAPI": "c01ca90b324f56c10a9050a844f241ee2ba9e31b"
+  "HashAPI": "91b5eeffcbcc5217ca95c0375f9a933ebde5a5d6"
  },
  {
   "Title": "955804",
@@ -12238,13 +12238,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 24133.96,
+  "ValorSaldoConta": 24144.57,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2025-10-06",
   "AvisoDados": null,
-  "HashAPI": "fa77034c12fba20eaa3c196afc15b693e925e610"
+  "HashAPI": "6f50ff5395621bf800929737d0bec53c815948ec"
  },
  {
   "Title": "959796",
@@ -12275,13 +12275,13 @@
   "ValorRendimentoAplicacao": 113500.18,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 23.69,
+  "ValorSaldoConta": 23.7,
   "OperaOBTV": true,
   "QtdTA": 5,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-07-27",
   "AvisoDados": null,
-  "HashAPI": "d4818c1251fa6b6fb0fe90295b25704b3f1dc671"
+  "HashAPI": "bbbe7d7a9f446b82de227aff366ca7cba1cea7db"
  },
  {
   "Title": "964658",
@@ -12312,13 +12312,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 49667.22,
+  "ValorSaldoConta": 49689.08,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2025-04-14",
   "AvisoDados": null,
-  "HashAPI": "c29701976c883edbefec41efca4b1854cf4a866f"
+  "HashAPI": "94f1aeb3b9552eabbbe2984fb4e070f9f78fecc4"
  },
  {
   "Title": "965445",
@@ -12349,13 +12349,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 3553679.92,
+  "ValorSaldoConta": 3555067.76,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": 1,
   "DataUltimoDesembolso": "2025-10-22",
   "AvisoDados": null,
-  "HashAPI": "323fbffd8a7316313fa5383a5aede61baa870cb9"
+  "HashAPI": "806e284f5fe1a05c997def59020c05b6bdb07014"
  },
  {
   "Title": "967649",
@@ -12386,13 +12386,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 2368564.61,
+  "ValorSaldoConta": 2369489.62,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": 2,
   "DataUltimoDesembolso": "2026-10-09",
   "AvisoDados": null,
-  "HashAPI": "6cba8abed84869800a6cb8dae19a67a23f920a61"
+  "HashAPI": "7b7bebfd7cfcb5370b874f5e1c7fd8d1f80f8c1d"
  },
  {
   "Title": "967650",
@@ -12423,13 +12423,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 284719.83,
+  "ValorSaldoConta": 284831.02,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-08-25",
   "AvisoDados": null,
-  "HashAPI": "7d627328441650da8d5d4cf0d911a7494dd53eaa"
+  "HashAPI": "3830e5ac8fd1706b793fda4b8c519a3b865f08ae"
  },
  {
   "Title": "967651",
@@ -12460,13 +12460,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 396487.62,
+  "ValorSaldoConta": 396662.14,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-07-10",
   "AvisoDados": null,
-  "HashAPI": "201b1166696ffeaa298bec00935078919b03d28d"
+  "HashAPI": "fbfa373101173a1e6a87059e54f82ea7f6b6d61d"
  },
  {
   "Title": "967652",
@@ -12497,13 +12497,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 2130729.55,
+  "ValorSaldoConta": 2130791.68,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2025-12-09",
   "AvisoDados": null,
-  "HashAPI": "a1159e80dd88d1f0a45c8571d10f229b238ef198"
+  "HashAPI": "59eaebf22e34b54126ab7dd73cd91cc93fffd748"
  },
  {
   "Title": "967653",
@@ -12534,13 +12534,13 @@
   "ValorRendimentoAplicacao": 56697.57,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 195867.07,
+  "ValorSaldoConta": 195943.56,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-03-12",
   "AvisoDados": null,
-  "HashAPI": "dd70afb6e775c0223efdfee0f3fbb3790b3b02fd"
+  "HashAPI": "b761c3ca3a21d18ef613465f3b860873892ca71d"
  },
  {
   "Title": "967654",
@@ -12571,13 +12571,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 1024531.74,
+  "ValorSaldoConta": 1024931.85,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2025-12-09",
   "AvisoDados": null,
-  "HashAPI": "a47a72448340bb2295c7515ff67a4e22693ebed5"
+  "HashAPI": "2f48b826540779e36af5d2a932fe851a01f259ed"
  },
  {
   "Title": "967655",
@@ -12645,13 +12645,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 433023.78,
+  "ValorSaldoConta": 404443.07,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-07-09",
   "AvisoDados": null,
-  "HashAPI": "1b16afd16462c06514b3cda732e1941f722687ce"
+  "HashAPI": "3e9599f4dc678e2a6ac1b1c59e62522965856d6e"
  },
  {
   "Title": "967711",
@@ -12719,13 +12719,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 3001854.08,
+  "ValorSaldoConta": 3003175.35,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-10-09",
   "AvisoDados": null,
-  "HashAPI": "3e4fa008e437cf3de30591f066b5978d127384a3"
+  "HashAPI": "7757a79791ad6ad22da8670b7930eaf5ca2900cf"
  },
  {
   "Title": "967715",
@@ -12756,13 +12756,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 2400574.75,
+  "ValorSaldoConta": 2401512.25,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-07-09",
   "AvisoDados": null,
-  "HashAPI": "c2ac75c503698b58ca0f359973a347b24aaa534f"
+  "HashAPI": "b65a6f6289af150b7532d6bb8d57646139823e38"
  },
  {
   "Title": "967717",
@@ -12793,13 +12793,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 1482795.37,
+  "ValorSaldoConta": 1483374.46,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-06-30",
   "AvisoDados": null,
-  "HashAPI": "1f0c6a37169a008bd215f0d420a032545dfc1310"
+  "HashAPI": "1f5f2446b0a77515f8b80c2bd0ca2ee003fe4485"
  },
  {
   "Title": "967718",
@@ -12830,13 +12830,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 9441761.42,
+  "ValorSaldoConta": 10353448.77,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-12-09",
   "AvisoDados": null,
-  "HashAPI": "a3942215f14ef1d26caf9c4bea470d912cfd3877"
+  "HashAPI": "60a1f58ec23581e9041e232d2001b369e1cc3a25"
  },
  {
   "Title": "967825",
@@ -12867,13 +12867,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 1301545.61,
+  "ValorSaldoConta": 1302053.91,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": 1,
   "DataUltimoDesembolso": "2025-12-09",
   "AvisoDados": null,
-  "HashAPI": "afe024f375b8da323c58c17873019956ae528b38"
+  "HashAPI": "1844eb6f7670549ec96da09196f7ae448f1c5897"
  },
  {
   "Title": "967826",
@@ -12904,13 +12904,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 3635976.42,
+  "ValorSaldoConta": 3637396.39,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": 1,
   "DataUltimoDesembolso": "2025-12-09",
   "AvisoDados": null,
-  "HashAPI": "948ecd4a9026d8db815bb191bd57c07391a4a87c"
+  "HashAPI": "6f16f9371b1c8cef15c7b8bcd973d3f5684b928a"
  },
  {
   "Title": "967827",
@@ -12978,13 +12978,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 4824273.05,
+  "ValorSaldoConta": 5918157.09,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": 1,
   "DataUltimoDesembolso": "2026-12-09",
   "AvisoDados": null,
-  "HashAPI": "6976a04aba73c58c1f4f067d9e4bec2fe60d5e4e"
+  "HashAPI": "d7d730e3ce3c36897d76f7abc9dd826a139c6395"
  },
  {
   "Title": "968031",
@@ -13015,13 +13015,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 70366.26,
+  "ValorSaldoConta": 70393.74,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-06-15",
   "AvisoDados": null,
-  "HashAPI": "6af5fa50ca9835d9e87cc471104f8ad6e3a97dd6"
+  "HashAPI": "8625e99238ee24976fcbe57b66078e04d124dec2"
  },
  {
   "Title": "968032",
@@ -13052,13 +13052,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 4794418.66,
+  "ValorSaldoConta": 4796291.05,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-10-09",
   "AvisoDados": null,
-  "HashAPI": "2ba0d8a7ad13fa0972d7f11823a80d4c81b90b28"
+  "HashAPI": "172f11dd23338269d1678c56aa72f4bde2fd884a"
  },
  {
   "Title": "968033",
@@ -13089,13 +13089,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 647808.85,
+  "ValorSaldoConta": 648061.84,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": 1,
   "DataUltimoDesembolso": "2026-06-15",
   "AvisoDados": null,
-  "HashAPI": "5d0bc739618c40839182fb6a25f632406d2aec1d"
+  "HashAPI": "0ac8b9cc5cc7ee54f939db74fc95692dc91215f6"
  },
  {
   "Title": "968079",
@@ -13126,13 +13126,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 2186010.92,
+  "ValorSaldoConta": 2181664.65,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": 1,
   "DataUltimoDesembolso": "2026-07-09",
   "AvisoDados": null,
-  "HashAPI": "a4e114676c0c9dbdbe907554e7b58d6b7a17962e"
+  "HashAPI": "e4813658e9248436324b5f0a26cb4d6b246258a2"
  },
  {
   "Title": "968082",
@@ -13163,13 +13163,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 1690817.64,
+  "ValorSaldoConta": 1691477.97,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-06-15",
   "AvisoDados": null,
-  "HashAPI": "84bd318548e430443c92e9201f9eddf5b8ac4de4"
+  "HashAPI": "59f61910643efdbcbc038a46358e775edfb2fc7b"
  },
  {
   "Title": "968101",
@@ -13200,13 +13200,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 2552528.86,
+  "ValorSaldoConta": 1330375.72,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-08-14",
   "AvisoDados": null,
-  "HashAPI": "fc951eccc2ef7fcec1831c1f9f9aaf48ab7124e5"
+  "HashAPI": "f68f5cf80d9b528706436d4f69379c782e1ca3e4"
  },
  {
   "Title": "968170",
@@ -13237,13 +13237,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 147377.9,
+  "ValorSaldoConta": 147435.45,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2025-10-22",
   "AvisoDados": null,
-  "HashAPI": "02521b56e927662d5e7b6559edd6ce224c8dafcd"
+  "HashAPI": "1531bfa7ce8420372ca4938e7aa48ab7de90a497"
  },
  {
   "Title": "968328",
@@ -13274,13 +13274,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 410896.87,
+  "ValorSaldoConta": 411057.34,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-06-18",
   "AvisoDados": null,
-  "HashAPI": "cfa9cd33ae11375bcee60217a4f79e78384dde42"
+  "HashAPI": "0c87fb3b94c64b95100d75af142dbe044ebb6fd2"
  },
  {
   "Title": "969850",
@@ -13311,13 +13311,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 8122363.77,
+  "ValorSaldoConta": 8125535.86,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": 1,
   "DataUltimoDesembolso": "2026-11-09",
   "AvisoDados": null,
-  "HashAPI": "787785cc5b74d53f9b0d76b53660267fab4fa94f"
+  "HashAPI": "26b8d657355bb1c50cb6b046aeba56728d2f2000"
  },
  {
   "Title": "974869",
@@ -13422,13 +13422,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 11154499.82,
+  "ValorSaldoConta": 11158856.06,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-04-29",
   "AvisoDados": null,
-  "HashAPI": "37ac432bd6313091456d3bc0e1e64d4be84abffc"
+  "HashAPI": "a65c8c80ca03942ea133c661e899dd45eca47b02"
  },
  {
   "Title": "995151",
@@ -13459,13 +13459,13 @@
   "ValorRendimentoAplicacao": null,
   "ValorSaldoRemanTesouro": null,
   "ValorSaldoRemanConvenente": null,
-  "ValorSaldoConta": 207984.69,
+  "ValorSaldoConta": 208065.91,
   "OperaOBTV": true,
   "QtdTA": null,
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2026-05-19",
   "AvisoDados": null,
-  "HashAPI": "1393cfed965cde97aa8cc58e0a01edec5c3d53f7"
+  "HashAPI": "ce464cd531af1c9e573a3aa93c8af5c8791c83ca"
  },
  {
   "Title": "995324",
