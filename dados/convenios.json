@@ -12227,7 +12227,7 @@
   "NrProcesso": "01300003194202469",
   "DataAssinatura": "2025-06-17",
   "DataPublicacao": "2025-01-20",
-  "VigenciaInicio": "2025-06-17",
+  "VigenciaInicio": "2025-01-15",
   "VigenciaFim": "2028-01-16",
   "ValorGlobal": 600000.0,
   "ValorRepasse": 300000.0,
@@ -12244,7 +12244,7 @@
   "QtdProrroga": null,
   "DataUltimoDesembolso": "2025-10-06",
   "AvisoDados": null,
-  "HashAPI": "ded78327d04b2978fa38f158027e53f8d397dcac"
+  "HashAPI": "601a2b8f9eee93e304b19564c7a6383f87f9f514"
  },
  {
   "Title": "959796",
