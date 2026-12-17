@@ -16290,10 +16290,10 @@
   "Responsavel": "Concedente",
   "DataPrevista": "2026-10-31",
   "Valor": 800000.0,
-  "Situacao": "Em aberto",
-  "DataQuitacao": null,
+  "Situacao": "Quitada",
+  "DataQuitacao": "2026-12-16",
   "AvisoDados": null,
-  "HashAPI": "8b008920bec4f207cbf96cb6ab9b29572b5bb9a2"
+  "HashAPI": "61b0ed02be25a555f32707c57e99c30d9b81f208"
  },
  {
   "Title": "7AAJHM-Concedente-1",

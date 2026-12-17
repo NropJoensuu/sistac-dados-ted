@@ -21238,5 +21238,17 @@
   "NumerosEmpenho": "2024NE008112",
   "AvisoDados": null,
   "HashAPI": "7d10338e5c18c7256a11ae984ca6dfc672105194"
+ },
+ {
+  "Title": "424316",
+  "NumeroConvenio": "7AAHQS",
+  "DataDesembolso": "2026-12-16",
+  "NumeroOB": "2026OB042490",
+  "UGEmitente": "364102",
+  "Observacao": "PI 25530019-26 SLR 805977/2026 PROC 630003/2026-2 PROC SEI 01300.007465/2026-17 FONTE 1000A00567, REFERENTE AO PAGAMENTO DOS RECURSOS DO TED 7AABMJ.",
+  "Valor": 200000.0,
+  "NumerosEmpenho": "2026NE008472",
+  "AvisoDados": null,
+  "HashAPI": "cd818511fd9b156c3ad0865b178243bbc78c2773"
  }
 ]
