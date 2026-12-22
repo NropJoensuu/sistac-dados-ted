@@ -9,10 +9,10 @@
   "NaturezaDespesa": "33302031",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1600000.0,
   "AvisoDados": null,
-  "HashAPI": "4b30c55513a4f84cfb0387365a9c175aaed04ee7"
+  "HashAPI": "5e1a52f4adf16cf70050e0ab1ec376dc28d9d139"
  },
  {
   "Title": "1116",
@@ -24,10 +24,10 @@
   "NaturezaDespesa": "44302031",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 2400000.0,
   "AvisoDados": null,
-  "HashAPI": "43d077f3b1f6b638efa8356deae6b54c1b46f3cc"
+  "HashAPI": "9c0eb9bd501af99716a49a990c3f6b431980f5d8"
  },
  {
   "Title": "1367",
@@ -114,10 +114,10 @@
   "NaturezaDespesa": "33302003",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 170000.0,
   "AvisoDados": null,
-  "HashAPI": "df9512cfcdb6f125abab2ff8338a79e76500d685"
+  "HashAPI": "59d0dfb5c27fd5c25dd27636fab96f00f5783d3a"
  },
  {
   "Title": "1592",
@@ -129,10 +129,10 @@
   "NaturezaDespesa": "44302003",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 30000.0,
   "AvisoDados": null,
-  "HashAPI": "eb6d7e1a6060d01c8a05c68fbfd6e1be0b4edb4c"
+  "HashAPI": "627fdf90382aa82aefb25dd83ed8768b63f0645c"
  },
  {
   "Title": "1603",
@@ -144,10 +144,10 @@
   "NaturezaDespesa": "33302005",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 680000.0,
   "AvisoDados": null,
-  "HashAPI": "2348e661ec194df5436085e14dae242dbb5fb23f"
+  "HashAPI": "20bab043445482603a9feae1a3c1d5ab9b24ba58"
  },
  {
   "Title": "1607",
@@ -159,10 +159,10 @@
   "NaturezaDespesa": "44302005",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 120000.0,
   "AvisoDados": null,
-  "HashAPI": "9b6ef3dcbde961f4033bd9ea6e8752563daeb5ce"
+  "HashAPI": "04f2652c704069b60dcf929a821b18a84422a07f"
  },
  {
   "Title": "1611",
@@ -174,10 +174,10 @@
   "NaturezaDespesa": "33302007",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1700000.0,
   "AvisoDados": null,
-  "HashAPI": "92cf0d375364a7303d93748f544ad183a803d3bd"
+  "HashAPI": "bf5ad004e126c87c453cad023978a3cab48ae388"
  },
  {
   "Title": "1615",
@@ -189,10 +189,10 @@
   "NaturezaDespesa": "44302007",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 300000.0,
   "AvisoDados": null,
-  "HashAPI": "d6da123d4777b467302d656b0055510d328c3411"
+  "HashAPI": "30ad20522044e0878f00f573e52f87061c8fb8e9"
  },
  {
   "Title": "1616",
@@ -204,10 +204,10 @@
   "NaturezaDespesa": "33302009",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1190000.0,
   "AvisoDados": null,
-  "HashAPI": "bf81afa03c9bbf0c80c99a8c2c4b7aac5dcf8b14"
+  "HashAPI": "be10aea8b90e444a47698b3647b9e13e87b4e7ab"
  },
  {
   "Title": "1617",
@@ -219,10 +219,10 @@
   "NaturezaDespesa": "44302009",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 210000.0,
   "AvisoDados": null,
-  "HashAPI": "c2a40e07b2a610625b272c1a535ed04bf4bee761"
+  "HashAPI": "2f279b8ff11f70f5dfbc4a242a6967afb50b1a3b"
  },
  {
   "Title": "1618",
@@ -234,10 +234,10 @@
   "NaturezaDespesa": "33302011",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 850000.0,
   "AvisoDados": null,
-  "HashAPI": "26b4efb1c3e61e36f1ff8c6ffe803c7b534d4f2f"
+  "HashAPI": "dbfe0dcf8bc57d1557c4f075a9858c4bd2876cad"
  },
  {
   "Title": "1619",
@@ -249,10 +249,10 @@
   "NaturezaDespesa": "44302011",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 150000.0,
   "AvisoDados": null,
-  "HashAPI": "b598b84b370127d9d659a58bfd5d5127328fd5ae"
+  "HashAPI": "97b2cce1e42e24e11cbf6c0fdffa72d42a3af6d3"
  },
  {
   "Title": "1620",
@@ -264,10 +264,10 @@
   "NaturezaDespesa": "33302013",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 680000.0,
   "AvisoDados": null,
-  "HashAPI": "70f50de7a9fe5f7c8ec892284f3017faab6129c4"
+  "HashAPI": "82001d3ff0fbb72a847f44a28093d945be1cf3e4"
  },
  {
   "Title": "1622",
@@ -279,10 +279,10 @@
   "NaturezaDespesa": "44302013",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 120000.0,
   "AvisoDados": null,
-  "HashAPI": "635a297aa04e895cf3171cebf2ed07e6870b9db3"
+  "HashAPI": "cd4dd11deea002975719b38e5f834aaa817fd7e0"
  },
  {
   "Title": "1628",
@@ -294,10 +294,10 @@
   "NaturezaDespesa": "33302015",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 340000.0,
   "AvisoDados": null,
-  "HashAPI": "199c59163828243f16cbfd1750b1f01fe2c0c251"
+  "HashAPI": "c75554ac481ea11737a119509f99a0b04fdf5ebd"
  },
  {
   "Title": "1630",
@@ -309,10 +309,10 @@
   "NaturezaDespesa": "44302015",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 60000.0,
   "AvisoDados": null,
-  "HashAPI": "ef9dcc55b43032ea9c32332233ebf90a55ee5eff"
+  "HashAPI": "0681c4a0acaabee61bf3f37f8e20d246a3204bf6"
  },
  {
   "Title": "1632",
@@ -324,10 +324,10 @@
   "NaturezaDespesa": "33302023",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1700000.0,
   "AvisoDados": null,
-  "HashAPI": "32e69d3d08b96a72feebdbfc531cee6ad728361e"
+  "HashAPI": "1ab34958f663058e7ef538e02fa1113ca83e937f"
  },
  {
   "Title": "1633",
@@ -339,10 +339,10 @@
   "NaturezaDespesa": "44302023",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 300000.0,
   "AvisoDados": null,
-  "HashAPI": "4f72f9087c67205863dfb2fc384eb7922fb11e1e"
+  "HashAPI": "e81ac9915af4d1c68b20823a13dcc61d389b4e35"
  },
  {
   "Title": "1635",
@@ -354,10 +354,10 @@
   "NaturezaDespesa": "33302025",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1190000.0,
   "AvisoDados": null,
-  "HashAPI": "9cc66dd73980d167289113965117b9cf3b1d4fe9"
+  "HashAPI": "964435079f80dd070273c91875a3da99054e6c50"
  },
  {
   "Title": "1636",
@@ -369,10 +369,10 @@
   "NaturezaDespesa": "44302025",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 210000.0,
   "AvisoDados": null,
-  "HashAPI": "5540631351358ba61dfea9894ffa56d1d04d77a8"
+  "HashAPI": "3415853db9ca863545bf616ac0fbd204b758282f"
  },
  {
   "Title": "1639",
@@ -384,10 +384,10 @@
   "NaturezaDespesa": "33302029",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 850000.0,
   "AvisoDados": null,
-  "HashAPI": "52bb4b9fd8881c4140ea54da1a95894a8c231f01"
+  "HashAPI": "d1170a779d21410f0bac0befe9b8299eb41efa46"
  },
  {
   "Title": "1640",
@@ -399,10 +399,10 @@
   "NaturezaDespesa": "44302029",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 150000.0,
   "AvisoDados": null,
-  "HashAPI": "b22adae06b1301d7f76c4972efbf62fb994b1949"
+  "HashAPI": "3edc99da657e9fb04ff798f79cec064a14368d17"
  },
  {
   "Title": "1641",
@@ -414,10 +414,10 @@
   "NaturezaDespesa": "33302035",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 3570000.0,
   "AvisoDados": null,
-  "HashAPI": "76bdb35ed5687ec3d3a386413e0402e71ea85468"
+  "HashAPI": "392058f4e0002296492aa86375ced82519e939a1"
  },
  {
   "Title": "1642",
@@ -429,10 +429,10 @@
   "NaturezaDespesa": "44302035",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 630000.0,
   "AvisoDados": null,
-  "HashAPI": "e925aaa45dc317abbce625c18240ebc404beb766"
+  "HashAPI": "5ac5f1a79afe059689105ad9e3e2740f89d80f04"
  },
  {
   "Title": "1643",
@@ -444,10 +444,10 @@
   "NaturezaDespesa": "33302037",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 393550.0,
   "AvisoDados": null,
-  "HashAPI": "381d0e9692d0455f23bfd041f56afd8c3e3f4629"
+  "HashAPI": "bddfeaa310b09462b76c5c890027226653ffd662"
  },
  {
   "Title": "1644",
@@ -459,10 +459,10 @@
   "NaturezaDespesa": "44302037",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 69450.0,
   "AvisoDados": null,
-  "HashAPI": "ca8fe1c04a52361fca5d62e42e78a4d29320096b"
+  "HashAPI": "d27d9aab07695b04df6e024ed89743a72187b167"
  },
  {
   "Title": "1645",
@@ -474,10 +474,10 @@
   "NaturezaDespesa": "33302043",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 850000.0,
   "AvisoDados": null,
-  "HashAPI": "005425557f0d2ca059a3948560dbf46f4336e0f8"
+  "HashAPI": "f458f7ff27d0ae278cef9bd9e1c3dd67615dd473"
  },
  {
   "Title": "1647",
@@ -489,10 +489,10 @@
   "NaturezaDespesa": "44302043",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 150000.0,
   "AvisoDados": null,
-  "HashAPI": "8bd9afdb8ee62ac0470b30a26dd1519894e97323"
+  "HashAPI": "f99a601e90b73dca9ee998ab4dd2509649f09f4b"
  },
  {
   "Title": "1649",
@@ -504,10 +504,10 @@
   "NaturezaDespesa": "33302047",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 170000.0,
   "AvisoDados": null,
-  "HashAPI": "518214ed448d8d9d47a78fc8cec24e450aebfa7f"
+  "HashAPI": "d14566b0c64cb32b4bad7d939b9c9912c75ca5c0"
  },
  {
   "Title": "1650",
@@ -519,10 +519,10 @@
   "NaturezaDespesa": "44302047",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 30000.0,
   "AvisoDados": null,
-  "HashAPI": "d3c8a2ac7f441c93d5b866698fa3d6581bd41b34"
+  "HashAPI": "9277bbfd4d007dcab52d986081b1c19b470e486a"
  },
  {
   "Title": "1674",
@@ -804,10 +804,10 @@
   "NaturezaDespesa": "33302019",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 850000.0,
   "AvisoDados": null,
-  "HashAPI": "afe4af141cda57188135ac5441447f3abba3f262"
+  "HashAPI": "5f79fe342fddc93b4dc74bbe1f164343c534b238"
  },
  {
   "Title": "1818",
@@ -819,10 +819,10 @@
   "NaturezaDespesa": "44302019",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 150000.0,
   "AvisoDados": null,
-  "HashAPI": "b4ab943bd7f245c027d9aa4971ef4a97714f2c0c"
+  "HashAPI": "8fb17f3e705ce0f68876864448e793a65e33c4c7"
  },
  {
   "Title": "1820",
@@ -834,10 +834,10 @@
   "NaturezaDespesa": "33302048",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 97462.6,
   "AvisoDados": null,
-  "HashAPI": "1b44e61ba9bb117065dadd0b986514b849ca2280"
+  "HashAPI": "57dc9baea0b1c8a66d2d0986a7f00a1f6e7f74c8"
  },
  {
   "Title": "1821",
@@ -849,10 +849,10 @@
   "NaturezaDespesa": "44302048",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 103713.0,
   "AvisoDados": null,
-  "HashAPI": "63e18649651c8197e9adc22651a6317334afe981"
+  "HashAPI": "decdb373dd00b5dea983adbdc86b6470745dbf49"
  },
  {
   "Title": "1824",
@@ -864,10 +864,10 @@
   "NaturezaDespesa": "33302017",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 306000.0,
   "AvisoDados": null,
-  "HashAPI": "8c0501aad0602e393eaf28c569ab05254a0db32a"
+  "HashAPI": "771fac6cc61ef0728ab23f5f39935213071a5e3f"
  },
  {
   "Title": "1826",
@@ -879,10 +879,10 @@
   "NaturezaDespesa": "44302017",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 54000.0,
   "AvisoDados": null,
-  "HashAPI": "5ba79f980ae424c56a2e211aaecddac9634fd615"
+  "HashAPI": "45115610010e05c93b7cb3a15f17f9eebeaa74b6"
  },
  {
   "Title": "1836",
@@ -2814,10 +2814,10 @@
   "NaturezaDespesa": "33302048",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 0.05,
   "AvisoDados": null,
-  "HashAPI": "58cd5089422d2d54e695f4f51f1d8efcf9bdff99"
+  "HashAPI": "1c86facfdd07b799fdf9160cf7ede905b674e36f"
  },
  {
   "Title": "6362",
@@ -2829,10 +2829,10 @@
   "NaturezaDespesa": "44302039",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 3000000.0,
   "AvisoDados": null,
-  "HashAPI": "a66d223eeb675c663f8d4e0682b6bd0bc9d4ad5a"
+  "HashAPI": "73ca9f26fa2594ae74909e831f17d55656c1ea94"
  },
  {
   "Title": "6369",
@@ -2844,10 +2844,10 @@
   "NaturezaDespesa": "33302039",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 6000000.0,
   "AvisoDados": null,
-  "HashAPI": "dfc3f7a903ee2f05c81d35791e38675f691df2c2"
+  "HashAPI": "a66272788eced4e92d283ae53447329aa477c762"
  },
  {
   "Title": "7087",
@@ -3024,10 +3024,10 @@
   "NaturezaDespesa": "44302039",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": -3000000.0,
   "AvisoDados": null,
-  "HashAPI": "0b5aa5bbc48a57899c8b6701f7f0f4b68689dc9a"
+  "HashAPI": "513cc3859d65115fa09af98aedf40852bd504b07"
  },
  {
   "Title": "7326",
@@ -3039,10 +3039,10 @@
   "NaturezaDespesa": "33302039",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": -5000000.0,
   "AvisoDados": null,
-  "HashAPI": "ef8620bfe7df60bab4d734c98aed59794230bc79"
+  "HashAPI": "b1e9d2eee3400eed82aa8377784a54cff0fcbf14"
  },
  {
   "Title": "7337",
@@ -7164,10 +7164,10 @@
   "NaturezaDespesa": "33302003",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 261136.11,
   "AvisoDados": null,
-  "HashAPI": "25b3740a34856eedad2f2e006ebc61e8284ccf09"
+  "HashAPI": "ae37934a03c7e74d8106583d775265795ad26c6f"
  },
  {
   "Title": "41000",
@@ -7179,10 +7179,10 @@
   "NaturezaDespesa": "44302003",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 175944.89,
   "AvisoDados": null,
-  "HashAPI": "0189ca7a9d5387c51401c8e65b72087cc4181d08"
+  "HashAPI": "2e1e830c69ccfedba29a63e8049d5afdced28e3f"
  },
  {
   "Title": "41009",
@@ -7194,10 +7194,10 @@
   "NaturezaDespesa": "33302005",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 588474.97,
   "AvisoDados": null,
-  "HashAPI": "68798bfa7a9a1f887d4fc0560b2ebfbc3d11128c"
+  "HashAPI": "0661b064bbb4a47251931a8dc8118ac9642b1a79"
  },
  {
   "Title": "41018",
@@ -7209,10 +7209,10 @@
   "NaturezaDespesa": "44302005",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 396495.03,
   "AvisoDados": null,
-  "HashAPI": "66d87ab8b98a9c517aecb44ec8e31ce5c9c9901c"
+  "HashAPI": "19902f36bb5712d64c4dc56be3e1678dfad92ba3"
  },
  {
   "Title": "41031",
@@ -7224,10 +7224,10 @@
   "NaturezaDespesa": "33302007",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1471187.43,
   "AvisoDados": null,
-  "HashAPI": "9e287f1072664db6af8c9ebdfc873056483667c2"
+  "HashAPI": "e63af97722475407ecd1bd736c0a56284913236c"
  },
  {
   "Title": "41033",
@@ -7239,10 +7239,10 @@
   "NaturezaDespesa": "44302007",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 991237.57,
   "AvisoDados": null,
-  "HashAPI": "2eb4950173920b848e01a0d407b00f4e2b7f3753"
+  "HashAPI": "945d2a9a4ac0e704752bd7e4b0a64d44c655b4e7"
  },
  {
   "Title": "41057",
@@ -7254,10 +7254,10 @@
   "NaturezaDespesa": "33302009",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1029831.5,
   "AvisoDados": null,
-  "HashAPI": "8d7af24abfe6e35fbfdef42b0277cf40b70513ad"
+  "HashAPI": "88fa0ea70c45b79ee4e9b532c08d51e09621ed56"
  },
  {
   "Title": "41077",
@@ -7269,10 +7269,10 @@
   "NaturezaDespesa": "44302009",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 693866.5,
   "AvisoDados": null,
-  "HashAPI": "819d254e8616811192f6ec8523df8bcd361c059f"
+  "HashAPI": "1b4f16e4d68038f3924e3aaf9a46d02c62ba83db"
  },
  {
   "Title": "41100",
@@ -7284,10 +7284,10 @@
   "NaturezaDespesa": "33302013",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 588474.97,
   "AvisoDados": null,
-  "HashAPI": "a6a8cb19e226d815b260d0f1c67a59c7684ee256"
+  "HashAPI": "90aa4fa13845df9f1f4009fb90908c4243aae6dd"
  },
  {
   "Title": "41119",
@@ -7299,10 +7299,10 @@
   "NaturezaDespesa": "44302013",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 396495.03,
   "AvisoDados": null,
-  "HashAPI": "551f98942dc32c34107ff29a264e35cd1b39f959"
+  "HashAPI": "8464bca16e862115fc8c159f56d495bb6aaeaf0d"
  },
  {
   "Title": "41141",
@@ -7314,10 +7314,10 @@
   "NaturezaDespesa": "33302015",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 477963.77,
   "AvisoDados": null,
-  "HashAPI": "fe0ecb5c70ad84c7961ef5d0ee09256bacd7f6c8"
+  "HashAPI": "0c73baf4f2c3a1142c521ab44eb504ad3863b8d4"
  },
  {
   "Title": "41159",
@@ -7329,10 +7329,10 @@
   "NaturezaDespesa": "44302015",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 322036.23,
   "AvisoDados": null,
-  "HashAPI": "d19a08c7c3a989e6c7469e838b8a5be18d5ac95c"
+  "HashAPI": "7bcc1a544c3970111df7dd44caa2fc3d2f992345"
  },
  {
   "Title": "41171",
@@ -7344,10 +7344,10 @@
   "NaturezaDespesa": "33302023",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1011441.84,
   "AvisoDados": null,
-  "HashAPI": "390b24b3524e50c7cb2ca001d7e9bb74b3d40346"
+  "HashAPI": "6df8d279e519e74695883912391f1dd2e96fc8e1"
  },
  {
   "Title": "41184",
@@ -7359,10 +7359,10 @@
   "NaturezaDespesa": "44302023",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 681476.16,
   "AvisoDados": null,
-  "HashAPI": "65328ffae182e8d361bade23dfd4b6e8b567249b"
+  "HashAPI": "04836b4f74b3caeaf9dde24c846e67a452c76c1c"
  },
  {
   "Title": "41315",
@@ -7464,10 +7464,10 @@
   "NaturezaDespesa": "33302019",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 919492.37,
   "AvisoDados": null,
-  "HashAPI": "174867caf274fa0de8fffad24875a3f166701991"
+  "HashAPI": "0877f4446a7f96d5e5b788af1ceb230be0b42f3e"
  },
  {
   "Title": "41335",
@@ -7479,10 +7479,10 @@
   "NaturezaDespesa": "44302019",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 619523.63,
   "AvisoDados": null,
-  "HashAPI": "2c144b96f28eedaa164d5f2685ca2588b7fcd148"
+  "HashAPI": "bd518e06b2faae2bdd0c10bfa0d98527e84b5739"
  },
  {
   "Title": "41339",
@@ -7494,10 +7494,10 @@
   "NaturezaDespesa": "33302025",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1029831.5,
   "AvisoDados": null,
-  "HashAPI": "040556df0c85ce0b05411167a686bc824a4e5a55"
+  "HashAPI": "196ffe7ca84ae48e3a5e30eec28006f322353f53"
  },
  {
   "Title": "41340",
@@ -7509,10 +7509,10 @@
   "NaturezaDespesa": "44302025",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 693866.5,
   "AvisoDados": null,
-  "HashAPI": "c0ecd91ddb228cd3a35170f75e2c0cf6ae651368"
+  "HashAPI": "e4ae22dc590b6312ade91eae1283893bea8efaca"
  },
  {
   "Title": "41341",
@@ -7539,10 +7539,10 @@
   "NaturezaDespesa": "33302031",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1103390.13,
   "AvisoDados": null,
-  "HashAPI": "f0179f9c6cd72bfffc426ceedb192bbe435d49da"
+  "HashAPI": "6cf711e8109cdeb4b9e02084f8c560228bb985f4"
  },
  {
   "Title": "41343",
@@ -7554,10 +7554,10 @@
   "NaturezaDespesa": "44302031",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 743427.87,
   "AvisoDados": null,
-  "HashAPI": "e1e40b8fe6637ae553f08673200fc954017dfed7"
+  "HashAPI": "0b23059e42e8655300dcc457cae4fa34f58fc2e0"
  },
  {
   "Title": "41345",
@@ -7569,10 +7569,10 @@
   "NaturezaDespesa": "33302029",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 551695.66,
   "AvisoDados": null,
-  "HashAPI": "75695b41f511d14b0f4735fcd2dd77d5839ff6c7"
+  "HashAPI": "aa3351c3f176588f553fe0fd27b32940d58f864e"
  },
  {
   "Title": "41346",
@@ -7584,10 +7584,10 @@
   "NaturezaDespesa": "44302029",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 371714.34,
   "AvisoDados": null,
-  "HashAPI": "09a497beb3c4f11c5ddb8a3cf689b7fad29395a3"
+  "HashAPI": "125ba3803eb2bc44fcaff42afe029bc0e18af2a2"
  },
  {
   "Title": "41348",
@@ -7599,10 +7599,10 @@
   "NaturezaDespesa": "33302037",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 356211.46,
   "AvisoDados": null,
-  "HashAPI": "2211d676e395c25fb928585115a4b00efcb70f4e"
+  "HashAPI": "93b87ece7a6c615f9257804b7cdeb83888a566ac"
  },
  {
   "Title": "41350",
@@ -7614,10 +7614,10 @@
   "NaturezaDespesa": "44302037",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 240003.54,
   "AvisoDados": null,
-  "HashAPI": "b2c2adb50bba05eb5ad34998c74df841c60bcc06"
+  "HashAPI": "44c0fff1f74c77eb53339498ffec2285d2c6b1ed"
  },
  {
   "Title": "41351",
@@ -7629,10 +7629,10 @@
   "NaturezaDespesa": "33302047",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 239067.92,
   "AvisoDados": null,
-  "HashAPI": "a9427d712b8ff3848c54fc3f7b1bbbdd6e2b9533"
+  "HashAPI": "a2f5684aabd0124d10f72ec41ce7bf102c49bbe5"
  },
  {
   "Title": "41352",
@@ -7644,10 +7644,10 @@
   "NaturezaDespesa": "44302047",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 161076.08,
   "AvisoDados": null,
-  "HashAPI": "ff239def582695086d26d70d94dc7a7b3e93c4e8"
+  "HashAPI": "3455d80f9bd5f64561b485f32c4bdbcde1dfccae"
  },
  {
   "Title": "41356",
@@ -7659,10 +7659,10 @@
   "NaturezaDespesa": "33302048",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 239067.92,
   "AvisoDados": null,
-  "HashAPI": "9517d6fb6e5ec5ac7953fc1e62d67789572d7d65"
+  "HashAPI": "c0fdbdb80d20654ebb186351509efd2851b371b9"
  },
  {
   "Title": "41358",
@@ -7674,10 +7674,10 @@
   "NaturezaDespesa": "44302048",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 161076.08,
   "AvisoDados": null,
-  "HashAPI": "2e0ed5697ef6e6839c5d5aa10fb861edcf8bbc97"
+  "HashAPI": "844753ad8b7907554168f2e3eebced964fd73d27"
  },
  {
   "Title": "42055",
@@ -8664,10 +8664,10 @@
   "NaturezaDespesa": "33302031",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 500000.0,
   "AvisoDados": null,
-  "HashAPI": "7b71546f9f900d4987a3d2fdb47a30af0aa57e0a"
+  "HashAPI": "8bc1fa286c6bc5d9ddd229ff7f9d2e1169cb78de"
  },
  {
   "Title": "48471",
@@ -8679,10 +8679,10 @@
   "NaturezaDespesa": "44302031",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 500000.0,
   "AvisoDados": null,
-  "HashAPI": "72508759a237aabdc7f892225b4f0cf690665080"
+  "HashAPI": "c63d2e35e44bd1b79e52fba7b08ce072fa0e4252"
  },
  {
   "Title": "48474",
@@ -10794,10 +10794,10 @@
   "NaturezaDespesa": "33302011",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1571141.5,
   "AvisoDados": null,
-  "HashAPI": "81f9569b8fc7def84becdc99a76ede7f94a8af73"
+  "HashAPI": "c434c8920d97ad4168aa7a497a3b9497896eb391"
  },
  {
   "Title": "83058",
@@ -10809,10 +10809,10 @@
   "NaturezaDespesa": "44302011",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 862154.67,
   "AvisoDados": null,
-  "HashAPI": "b90b6272601bce5999067b2c3547446c3adb7fed"
+  "HashAPI": "f84d106537749024db4ad84241f9801ede9d0da7"
  },
  {
   "Title": "83060",
@@ -10824,10 +10824,10 @@
   "NaturezaDespesa": "44302015",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 417963.87,
   "AvisoDados": null,
-  "HashAPI": "64c16547f524053de28130db258bff129c0475a5"
+  "HashAPI": "f0d8bd450be22550d161dd5ec101116d35d80f3d"
  },
  {
   "Title": "83062",
@@ -10839,10 +10839,10 @@
   "NaturezaDespesa": "44302017",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 306000.0,
   "AvisoDados": null,
-  "HashAPI": "d925cad188a6538eab9d63f48dbf193393fe38a2"
+  "HashAPI": "6e4eac06d1e541db2381d65feeac11d4edf46490"
  },
  {
   "Title": "83063",
@@ -10854,10 +10854,10 @@
   "NaturezaDespesa": "33302007",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 2828812.57,
   "AvisoDados": null,
-  "HashAPI": "be42bd359b8f53c40aab5807d7f8168b59d7cacc"
+  "HashAPI": "0c75254eabee6ec5cfe54b2644df9be9988d5549"
  },
  {
   "Title": "83065",
@@ -10869,10 +10869,10 @@
   "NaturezaDespesa": "44302007",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1171187.43,
   "AvisoDados": null,
-  "HashAPI": "67d01673edcc78819afa0f5775a6a8d745e56f09"
+  "HashAPI": "c89360484ace7c453063281e73682d5420d2948e"
  },
  {
   "Title": "83066",
@@ -10884,10 +10884,10 @@
   "NaturezaDespesa": "33302019",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1830507.63,
   "AvisoDados": null,
-  "HashAPI": "4f71c70b8261601bbc0bf84003eb79ef52590eae"
+  "HashAPI": "9ae4143d5e27639982e06a7aed9cd41f35df4d06"
  },
  {
   "Title": "83067",
@@ -10899,10 +10899,10 @@
   "NaturezaDespesa": "44302019",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 669492.37,
   "AvisoDados": null,
-  "HashAPI": "316573262e12be3f55e62e78668f8784e1d18775"
+  "HashAPI": "6005d6decf7be7ef6cdb2952389c23911f2b103c"
  },
  {
   "Title": "83068",
@@ -10914,10 +10914,10 @@
   "NaturezaDespesa": "33302037",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 690238.54,
   "AvisoDados": null,
-  "HashAPI": "c9e74d674719b8365e427b7e4405ffdc50fd4d29"
+  "HashAPI": "1a33d3ba7df0ae867f11ac4e627e1e79fd90e1bd"
  },
  {
   "Title": "83069",
@@ -10929,10 +10929,10 @@
   "NaturezaDespesa": "44302037",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 278261.46,
   "AvisoDados": null,
-  "HashAPI": "c55f2fabe85aadbfabc20f7160de6b0a1c940521"
+  "HashAPI": "a395c8d30c22d7afde57160d6e8a900ecc3f2602"
  },
  {
   "Title": "84953",
@@ -11754,10 +11754,10 @@
   "NaturezaDespesa": "33302009",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1835394.72,
   "AvisoDados": null,
-  "HashAPI": "d947d1252a817a3e02c8f6e4231f554b721cbbd2"
+  "HashAPI": "01c30fef0c2c015e2ad558225326a51d04d27f38"
  },
  {
   "Title": "94452",
@@ -12024,10 +12024,10 @@
   "NaturezaDespesa": "33302035",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 7792250.0,
   "AvisoDados": null,
-  "HashAPI": "3b14f93082294f7b558a79af9012943df84d0d07"
+  "HashAPI": "98fefc5e123ed783cdd44e3130275cff7d9eb6d4"
  },
  {
   "Title": "95689",
@@ -12039,10 +12039,10 @@
   "NaturezaDespesa": "44302029",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 501695.66,
   "AvisoDados": null,
-  "HashAPI": "e7b3420d4ab9574dce858ae7fb1ea344b85ce704"
+  "HashAPI": "d880ba1286e8021a03d8bf885f933aa941934191"
  },
  {
   "Title": "95800",
@@ -12204,10 +12204,10 @@
   "NaturezaDespesa": "33302029",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 998304.34,
   "AvisoDados": null,
-  "HashAPI": "6a48704bd56845dd4217703e683ad3dc1a3e3952"
+  "HashAPI": "b2050cad98c3f3fbe01853bdb828831010174140"
  },
  {
   "Title": "96024",
@@ -15594,10 +15594,10 @@
   "NaturezaDespesa": "33302045",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1539140.7,
   "AvisoDados": null,
-  "HashAPI": "a09391eeaeae09a000006c52b6d71762addbaa36"
+  "HashAPI": "9a34d113e7208e9648f9362c534b0a93c5407717"
  },
  {
   "Title": "107300",
@@ -15609,10 +15609,10 @@
   "NaturezaDespesa": "44302045",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1442255.74,
   "AvisoDados": null,
-  "HashAPI": "3f4b1f850729d8f1810dc9878384949a56b81c41"
+  "HashAPI": "c79b40dbaba82cb2913cede396fdb5dd084af919"
  },
  {
   "Title": "107302",
@@ -17349,10 +17349,10 @@
   "NaturezaDespesa": "33302015",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1000000.0,
   "AvisoDados": null,
-  "HashAPI": "ba5afeb9e17cd61d3d612caaf976e7f064641385"
+  "HashAPI": "7ae212b3e9219271df98878f281fb25e07365a80"
  },
  {
   "Title": "132648",
@@ -17364,10 +17364,10 @@
   "NaturezaDespesa": "33302003",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 257250.0,
   "AvisoDados": null,
-  "HashAPI": "aae3275717ccdaf583226bc927b314fbdb5d10a8"
+  "HashAPI": "9e74abec2dd7c9f1e367a0dea3d3ee7f70a817c7"
  },
  {
   "Title": "132654",
@@ -17379,10 +17379,10 @@
   "NaturezaDespesa": "33302017",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 105750.0,
   "AvisoDados": null,
-  "HashAPI": "67d53ece8301d38ec8ea11c5c4991b703d6938ba"
+  "HashAPI": "a26a653352e607ddf221f384627507fc2f19dc4a"
  },
  {
   "Title": "132658",
@@ -17394,10 +17394,10 @@
   "NaturezaDespesa": "33302009",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 279000.0,
   "AvisoDados": null,
-  "HashAPI": "af21d1e06d0d21226a6917bc1f0668cfc8c8dd56"
+  "HashAPI": "169254fad369230ee205be1c9c51ccd3554fef2c"
  },
  {
   "Title": "132661",
@@ -17409,10 +17409,10 @@
   "NaturezaDespesa": "33302025",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 264250.0,
   "AvisoDados": null,
-  "HashAPI": "a89a05b58b2f44e2aedf57ba5bec17288062b7c4"
+  "HashAPI": "c6bb9e3b823a8e08f69af1d77cdaf862f5534655"
  },
  {
   "Title": "132668",
@@ -17424,10 +17424,10 @@
   "NaturezaDespesa": "33302047",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 375750.0,
   "AvisoDados": null,
-  "HashAPI": "1f3260db860fc068316117d4010eea57d793ab11"
+  "HashAPI": "a049f4df61c9476de4af483e7b6bc19d234bbd36"
  },
  {
   "Title": "132670",
@@ -17439,10 +17439,10 @@
   "NaturezaDespesa": "44302007",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 1213144.75,
   "AvisoDados": null,
-  "HashAPI": "9ec2446b26b06a5a63dd81d883c738a39e8323a2"
+  "HashAPI": "fbe69f0500daa2bef7657d896e7f14264b351dbd"
  },
  {
   "Title": "132672",
@@ -17454,10 +17454,10 @@
   "NaturezaDespesa": "33302007",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 779520.75,
   "AvisoDados": null,
-  "HashAPI": "eaceed5a7bc08c86144d0ac12be073d149901ffa"
+  "HashAPI": "b8aa2c0a9a1e8f71d1c109fef5c00318577f42e8"
  },
  {
   "Title": "132677",
@@ -17469,10 +17469,10 @@
   "NaturezaDespesa": "44302023",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 778750.0,
   "AvisoDados": null,
-  "HashAPI": "0b743e74703a9d1135564720badf68105296450c"
+  "HashAPI": "10853ffe264b7b6eed98c9768e06d0cc062ddade"
  },
  {
   "Title": "132680",
@@ -17484,10 +17484,10 @@
   "NaturezaDespesa": "44302029",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 921610.25,
   "AvisoDados": null,
-  "HashAPI": "289ef837fc20433660836b887d87e336b600faae"
+  "HashAPI": "8d6efacd4e9aaf7e6fe077178ce4993f95923e2f"
  },
  {
   "Title": "132684",
@@ -17499,10 +17499,10 @@
   "NaturezaDespesa": "33302029",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 370513.25,
   "AvisoDados": null,
-  "HashAPI": "a00eaa80c6a08e502c2b56e37d623e31a7820c64"
+  "HashAPI": "2c485c078876c918d394f0b70a7d69d52cdd5a0d"
  },
  {
   "Title": "132687",
@@ -17514,10 +17514,10 @@
   "NaturezaDespesa": "44302045",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 750000.0,
   "AvisoDados": null,
-  "HashAPI": "c1bcad986d1bff0a31788ccf8abee0ec1d181677"
+  "HashAPI": "8731b50ab5cb27f752b1303c03695e6eaeeba246"
  },
  {
   "Title": "132691",
@@ -17529,10 +17529,10 @@
   "NaturezaDespesa": "33302045",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 750000.0,
   "AvisoDados": null,
-  "HashAPI": "84b596f3671bb60ae250526c0779efd5b6c3176a"
+  "HashAPI": "09038595c6323880ad2a26aad9c4c5b8fb21fa35"
  },
  {
   "Title": "132696",
@@ -17544,10 +17544,10 @@
   "NaturezaDespesa": "44302033",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 36000.0,
   "AvisoDados": null,
-  "HashAPI": "0b296b1e38e458289c577ee7f952535429c72e54"
+  "HashAPI": "277ebbf41264e0cf2be8727a1d9b43d7383bc55b"
  },
  {
   "Title": "132855",
@@ -17559,10 +17559,10 @@
   "NaturezaDespesa": "33302007",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": -779520.75,
   "AvisoDados": null,
-  "HashAPI": "f95f8c7a1358e35b1b70d9259279c0e0c982be7c"
+  "HashAPI": "cf839880929a7a9e522b43c3fed84e90f8c2891d"
  },
  {
   "Title": "132874",
@@ -17574,10 +17574,10 @@
   "NaturezaDespesa": "33302007",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 779520.75,
   "AvisoDados": null,
-  "HashAPI": "a282ed02b94b5b4b7c295d82be8f88632ae037b0"
+  "HashAPI": "1a64a08d8018f072d46169e259bfaeac48630cf3"
  },
  {
   "Title": "132878",
@@ -17589,10 +17589,10 @@
   "NaturezaDespesa": "44302045",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": -750000.0,
   "AvisoDados": null,
-  "HashAPI": "8a9d97b2c55052a76f18e9285248e1304d77997f"
+  "HashAPI": "8373770d0708ea93c882d12db4a2c98321e7d74b"
  },
  {
   "Title": "132884",
@@ -17604,10 +17604,10 @@
   "NaturezaDespesa": "44302045",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 750000.0,
   "AvisoDados": null,
-  "HashAPI": "0bdeace9683ce7c62da5781ddade7f55806d8c31"
+  "HashAPI": "7e8bf7709cdbea2537c8f9125d518946026d0642"
  },
  {
   "Title": "132909",
@@ -20799,10 +20799,10 @@
   "NaturezaDespesa": "44302015",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": -0.1,
   "AvisoDados": null,
-  "HashAPI": "dc007d5508e52ca2321f3786bf84afafa3babf43"
+  "HashAPI": "236bf16446424b2f31eb6ca1ad8c596855793070"
  },
  {
   "Title": "144880",
@@ -29784,10 +29784,10 @@
   "NaturezaDespesa": "33302025",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": -264250.0,
   "AvisoDados": null,
-  "HashAPI": "559f81693df9fbbb0669a7172bfbd583b89b9a40"
+  "HashAPI": "eed2e82f30cdcb5cb0f8260421c0b8c4f8351419"
  },
  {
   "Title": "246257",
@@ -29799,10 +29799,10 @@
   "NaturezaDespesa": "33302025",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": 264250.0,
   "AvisoDados": null,
-  "HashAPI": "72d339600968ac56d93724fb41038245adae3552"
+  "HashAPI": "d638b7954ea02cc7ad2ad12ca2a017a3df8c4615"
  },
  {
   "Title": "247510",
@@ -37254,10 +37254,10 @@
   "NaturezaDespesa": "33302025",
   "FonteRecurso": "0100000000",
   "PlanoInterno": "8686",
-  "PTRES": "06373",
+  "PTRES": "006373",
   "Valor": -264250.0,
   "AvisoDados": null,
-  "HashAPI": "1b590108963a69501d0b6abb79ac56ddd1ad7e9f"
+  "HashAPI": "e55f205dbd2d6aa3b76d3616e2e90babf4374318"
  },
  {
   "Title": "384460",
