@@ -32955,9 +32955,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 99000000,
+  "Valor": -99000000,
   "AvisoDados": null,
-  "HashAPI": "7aee6f332c21951a3376b8d42a01cc356329d342"
+  "HashAPI": "083679ca4b8ddd7b73405fb0587322dae2ba24b5"
  },
  {
   "Title": "N1674-1",
@@ -33935,9 +33935,9 @@
   "PTRES": "236786",
   "UGResponsavel": "580008",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 1500000,
+  "Valor": -1500000,
   "AvisoDados": null,
-  "HashAPI": "6fc4630694b4d37582c435db82faf346105c3212"
+  "HashAPI": "0351a124923081c2f5aea17e78b813af87a2db30"
  },
  {
   "Title": "N207-1",
@@ -34395,9 +34395,9 @@
   "PTRES": "235867",
   "UGResponsavel": "420030",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 1700000,
+  "Valor": -1700000,
   "AvisoDados": null,
-  "HashAPI": "d5287e1ec8e4a3d78514b1b153117eea9d6a9fd9"
+  "HashAPI": "8a7321dae7196cf02fbff5b73d4f5eb85fb307ec"
  },
  {
   "Title": "N2269-1",
@@ -35095,9 +35095,9 @@
   "PTRES": "235867",
   "UGResponsavel": "420030",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 1700000,
+  "Valor": -1700000,
   "AvisoDados": null,
-  "HashAPI": "b9d2e350f8b144e12b683feca28c54f9fbb7e1b8"
+  "HashAPI": "cea0e0b1e624d119cc35af6bbdec800ba91ad94c"
  },
  {
   "Title": "N2638-1",
@@ -35915,9 +35915,9 @@
   "PTRES": "233730",
   "UGResponsavel": "240110",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 1000000,
+  "Valor": -1000000,
   "AvisoDados": null,
-  "HashAPI": "fa26427d46548dea81e1253898e49e6a5ffcf45b"
+  "HashAPI": "30bbb222d47838cc9132b4b8b9b330b5060698da"
  },
  {
   "Title": "N3308-1",
@@ -36035,9 +36035,9 @@
   "PTRES": "236541",
   "UGResponsavel": "530013",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 18946.14,
+  "Valor": -18946.14,
   "AvisoDados": null,
-  "HashAPI": "a74b41cfc41d140c79e61bd1966c74566a240b08"
+  "HashAPI": "1e96217e5ea3c501aa5efe9055b1ac834fd690f7"
  },
  {
   "Title": "N3423-2",
@@ -36055,9 +36055,9 @@
   "PTRES": "236541",
   "UGResponsavel": "530013",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 38519.59,
+  "Valor": -38519.59,
   "AvisoDados": null,
-  "HashAPI": "8374c3c75fb6f17c921de2bb4206444c4bb81df2"
+  "HashAPI": "e2d76e612a6c6493e9fda3b506226f6b9cfb895d"
  },
  {
   "Title": "N3533-1",
@@ -36295,9 +36295,9 @@
   "PTRES": "234054",
   "UGResponsavel": null,
   "EsferaOrcamentaria": "Orçamento de Seguridade Social",
-  "Valor": 3367,
+  "Valor": -3367,
   "AvisoDados": null,
-  "HashAPI": "090b4741e680d40f37c88c1114be26899ce3ec2c"
+  "HashAPI": "ea78983fd27bbdf8b97830458fa261cd75891be8"
  },
  {
   "Title": "N3616-2",
@@ -36315,9 +36315,9 @@
   "PTRES": "234054",
   "UGResponsavel": null,
   "EsferaOrcamentaria": "Orçamento de Seguridade Social",
-  "Valor": 9455.95,
+  "Valor": -9455.95,
   "AvisoDados": null,
-  "HashAPI": "716b32062a66bdab71df0b15e977ae5d2f3e02de"
+  "HashAPI": "4da701cb7dfdcbe7651bf3860898e758871d21ac"
  },
  {
   "Title": "N3620-1",
@@ -36595,9 +36595,9 @@
   "PTRES": "264033",
   "UGResponsavel": "240317",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 200000,
+  "Valor": -200000,
   "AvisoDados": null,
-  "HashAPI": "53c3c30edcba32720235b69669bf953d694dd135"
+  "HashAPI": "2b1d1eb5971c64363937816264ae9dfc77b25fb6"
  },
  {
   "Title": "N3822-2",
@@ -36615,9 +36615,9 @@
   "PTRES": "233875",
   "UGResponsavel": "240317",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 600000,
+  "Valor": -600000,
   "AvisoDados": null,
-  "HashAPI": "557f228844310e3418d61bf38d5d0df2746c688b"
+  "HashAPI": "24cd26f23598a664b6befc61985336f5b2ca21ca"
  },
  {
   "Title": "N3823-1",
@@ -36755,9 +36755,9 @@
   "PTRES": "233679",
   "UGResponsavel": "240318",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 52800,
+  "Valor": -52800,
   "AvisoDados": null,
-  "HashAPI": "6286718f36693e4fdfa30d3fe36e586f519ba429"
+  "HashAPI": "b041bf2d26cfa99789577f14563f233c7a0894aa"
  },
  {
   "Title": "N3865-2",
@@ -36775,9 +36775,9 @@
   "PTRES": "233679",
   "UGResponsavel": "240318",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 187200,
+  "Valor": -187200,
   "AvisoDados": null,
-  "HashAPI": "ea1571a9d20baee25a09b135568253e3fc752259"
+  "HashAPI": "51b448f394c640d0049a828d121513bf4724b1ee"
  },
  {
   "Title": "N3882-1",
@@ -36835,9 +36835,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 1386529.49,
+  "Valor": -1386529.49,
   "AvisoDados": null,
-  "HashAPI": "f5b637a7f3b62a15a741fb115b72c0e59eb38fea"
+  "HashAPI": "2de4865451625aab9ed1911ac69c272df1767f0b"
  },
  {
   "Title": "N3886-1",
@@ -36955,9 +36955,9 @@
   "PTRES": "234594",
   "UGResponsavel": null,
   "EsferaOrcamentaria": "Orçamento de Seguridade Social",
-  "Valor": 559600,
+  "Valor": -559600,
   "AvisoDados": null,
-  "HashAPI": "763c9d2ab9181bdd44fda69b2d81f30b6fd5b15e"
+  "HashAPI": "1748077c61da7a35d3d2a6068df5993b911972ab"
  },
  {
   "Title": "N3936-1",
@@ -37015,9 +37015,9 @@
   "PTRES": "234054",
   "UGResponsavel": null,
   "EsferaOrcamentaria": "Orçamento de Seguridade Social",
-  "Valor": 14000.5,
+  "Valor": -14000.5,
   "AvisoDados": null,
-  "HashAPI": "c3c61362fcd5a2d2c3fac07a1543b71fab89cb61"
+  "HashAPI": "5f8116b1a14cfa376f9f78c1efe4de8c5cf5cde0"
  },
  {
   "Title": "N4059-1",
@@ -37295,9 +37295,9 @@
   "PTRES": "172539",
   "UGResponsavel": "240124",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 9660,
+  "Valor": -9660,
   "AvisoDados": null,
-  "HashAPI": "5ff0e24fb2ee1b6fd055c20a829c8364e40617b1"
+  "HashAPI": "60ac8af2b885067c727184f5c17045c273b69b85"
  },
  {
   "Title": "N4205-2",
@@ -37315,9 +37315,9 @@
   "PTRES": "172539",
   "UGResponsavel": "240124",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 9660,
+  "Valor": -9660,
   "AvisoDados": null,
-  "HashAPI": "28e21a1cdcefd39c20a77b5efd2b2f0d09a4e759"
+  "HashAPI": "732d24a70b1712dd65bc3cce0e091f59a9ecd3e6"
  },
  {
   "Title": "N4229-1",
@@ -37755,9 +37755,9 @@
   "PTRES": "233799",
   "UGResponsavel": "240333",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 375000,
+  "Valor": -375000,
   "AvisoDados": null,
-  "HashAPI": "267794de993a309fb94206e0eab05fca08dbbdc8"
+  "HashAPI": "ddbf9530065fe0909cf484c9965aad59fee0e02c"
  },
  {
   "Title": "N4321-1",
@@ -37795,9 +37795,9 @@
   "PTRES": "233755",
   "UGResponsavel": "240333",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 100000,
+  "Valor": -100000,
   "AvisoDados": null,
-  "HashAPI": "1861548c05af35c92b44b0fc0c6b109610bb89c6"
+  "HashAPI": "21d2467352b4c09bd1ee6fed1b2fe8374a8e35c0"
  },
  {
   "Title": "N4323-1",
@@ -37855,9 +37855,9 @@
   "PTRES": "236541",
   "UGResponsavel": "530013",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 2649610.76,
+  "Valor": -2649610.76,
   "AvisoDados": null,
-  "HashAPI": "029e6c26d046ea23c2cf1f699270b3141ce244d3"
+  "HashAPI": "171a2ed7fd2e36f6987a4a5931ddf1aa5ae965ea"
  },
  {
   "Title": "N442-1",
@@ -37935,9 +37935,9 @@
   "PTRES": "233875",
   "UGResponsavel": "240317",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 8000000,
+  "Valor": -8000000,
   "AvisoDados": null,
-  "HashAPI": "ab40ac020c11650dce5dd8e4e5b3cd8194e2bb0f"
+  "HashAPI": "b3f3dd7c3abc32d9efa93c1d54b866070c11d8cf"
  },
  {
   "Title": "N4445-1",
@@ -37955,9 +37955,9 @@
   "PTRES": "233875",
   "UGResponsavel": "240317",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 8000000,
+  "Valor": -8000000,
   "AvisoDados": null,
-  "HashAPI": "93d185b6d82587aed8b5361158186d62911b6300"
+  "HashAPI": "fe708291f484581feb382a7b88beea4cc599a84c"
  },
  {
   "Title": "N4446-1",
@@ -38295,9 +38295,9 @@
   "PTRES": "233672",
   "UGResponsavel": "240318",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 3085.32,
+  "Valor": -3085.32,
   "AvisoDados": null,
-  "HashAPI": "d91f1fc024db22f70e78dc329878700b93ce998e"
+  "HashAPI": "48cbd9fa16e39397b81ddb44745cf66108259b81"
  },
  {
   "Title": "N4663-2",
@@ -38315,9 +38315,9 @@
   "PTRES": "233672",
   "UGResponsavel": "240318",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 136.34,
+  "Valor": -136.34,
   "AvisoDados": null,
-  "HashAPI": "3358b76fd58fd3292cfe95b4a2b3c8762eb3f455"
+  "HashAPI": "2c266780b7722c8432f5b2c37e9f7cdf25f995d0"
  },
  {
   "Title": "N4722-1",
@@ -38495,9 +38495,9 @@
   "PTRES": "250303",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 2772860,
+  "Valor": -2772860,
   "AvisoDados": null,
-  "HashAPI": "eb3ff5bd813cd1cb881987c9d1ff9d7a48bf40d2"
+  "HashAPI": "dd48b96227ba6db3dea3231b3e6954378158522d"
  },
  {
   "Title": "N484-1",
@@ -38895,9 +38895,9 @@
   "PTRES": "250300",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 11830905.48,
+  "Valor": -11830905.48,
   "AvisoDados": null,
-  "HashAPI": "19c939573ef244b91b857f19cdf17b9c64f53f35"
+  "HashAPI": "4c41025283841631e17dc80525dc15f990973524"
  },
  {
   "Title": "N4996-1",
@@ -38915,9 +38915,9 @@
   "PTRES": "250303",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 3608600,
+  "Valor": -3608600,
   "AvisoDados": null,
-  "HashAPI": "9550e82a167e28df8637e2e161a2a4595994cfdb"
+  "HashAPI": "5f9825a2bc276d6f473abecb33b71e45eed111d6"
  },
  {
   "Title": "N5011-1",
@@ -39175,9 +39175,9 @@
   "PTRES": "260475",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 25000000,
+  "Valor": -25000000,
   "AvisoDados": null,
-  "HashAPI": "248260c914584a01a97d746c1854834ff08cab68"
+  "HashAPI": "2deabb2d128303b7efea204f10a07af95ef66176"
  },
  {
   "Title": "N5095-1",
@@ -39195,9 +39195,9 @@
   "PTRES": "250300",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 23383323.79,
+  "Valor": -23383323.79,
   "AvisoDados": null,
-  "HashAPI": "59920c3d018516da39e344c7c8cbca406916ce1d"
+  "HashAPI": "5ccf6c5a753313ee64461b2e25f4ebc45258504e"
  },
  {
   "Title": "N5096-1",
@@ -39215,9 +39215,9 @@
   "PTRES": "232915",
   "UGResponsavel": "200453",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 10478.5,
+  "Valor": -10478.5,
   "AvisoDados": null,
-  "HashAPI": "9bf39f5705c8ab37b61d75e809839772277f0bc2"
+  "HashAPI": "cbbd901e8049bb0f12bc3b33135d2beefda649af"
  },
  {
   "Title": "N5096-2",
@@ -39235,9 +39235,9 @@
   "PTRES": "232915",
   "UGResponsavel": "200453",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 20000,
+  "Valor": -20000,
   "AvisoDados": null,
-  "HashAPI": "5bba7041655d3e2caa51ead4c4a5450345460abb"
+  "HashAPI": "5652f1e881869446ac5948193af07cb88f18051f"
  },
  {
   "Title": "N5097-1",
@@ -39455,9 +39455,9 @@
   "PTRES": "250298",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 10700000,
+  "Valor": -10700000,
   "AvisoDados": null,
-  "HashAPI": "742ea028e589da3fcd4c89c5e44bf79968310177"
+  "HashAPI": "2753c967b350922423023e0e55b751122a45fed8"
  },
  {
   "Title": "N5226-1",
@@ -39555,9 +39555,9 @@
   "PTRES": "234054",
   "UGResponsavel": null,
   "EsferaOrcamentaria": "Orçamento de Seguridade Social",
-  "Valor": 1432.46,
+  "Valor": -1432.46,
   "AvisoDados": null,
-  "HashAPI": "8aeca22c25c85c85252d56c0d350eb95e4b34bd9"
+  "HashAPI": "9fbdef1c4f8ea56b59f4b36c79ac4ce25397a271"
  },
  {
   "Title": "N5292-2",
@@ -39575,9 +39575,9 @@
   "PTRES": "234054",
   "UGResponsavel": null,
   "EsferaOrcamentaria": "Orçamento de Seguridade Social",
-  "Valor": 561.5,
+  "Valor": -561.5,
   "AvisoDados": null,
-  "HashAPI": "5e1d38e220706c604985d6c8c1a03096ee9a02b8"
+  "HashAPI": "1b23ac8146bd5996c5892d2ec623abfba1c81724"
  },
  {
   "Title": "N5294-1",
@@ -39595,9 +39595,9 @@
   "PTRES": "233672",
   "UGResponsavel": "240318",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 34597.62,
+  "Valor": -34597.62,
   "AvisoDados": null,
-  "HashAPI": "c2b92b0ce1b8407544b1121114c66cffe752685a"
+  "HashAPI": "8c4af2972fd90f69e5ee9777802c80ca5a95ca65"
  },
  {
   "Title": "N5294-2",
@@ -39615,9 +39615,9 @@
   "PTRES": "233672",
   "UGResponsavel": "240318",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 33770.25,
+  "Valor": -33770.25,
   "AvisoDados": null,
-  "HashAPI": "711423eb50f320a7bb045c94a2cda9382edf4b75"
+  "HashAPI": "c0ff7ebca223700d095ddaeba229cee90b9629fe"
  },
  {
   "Title": "N5297-1",
@@ -39635,9 +39635,9 @@
   "PTRES": "233755",
   "UGResponsavel": "240333",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 291680,
+  "Valor": -291680,
   "AvisoDados": null,
-  "HashAPI": "004de31a00deb5fa9969347bd23dc8523795833f"
+  "HashAPI": "1442f0a1e37622160cfdb8c81f9bcdb50f1468b0"
  },
  {
   "Title": "N5299-1",
@@ -39655,9 +39655,9 @@
   "PTRES": "232915",
   "UGResponsavel": "200453",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 4176630,
+  "Valor": -4176630,
   "AvisoDados": null,
-  "HashAPI": "d33e229912d5e03662dee6678496d5601550e9b8"
+  "HashAPI": "57ef1d6117a7aa7f418835e89e6d25f80ddc45cd"
  },
  {
   "Title": "N5303-1",
@@ -39695,9 +39695,9 @@
   "PTRES": "233730",
   "UGResponsavel": "240110",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 1000000,
+  "Valor": -1000000,
   "AvisoDados": null,
-  "HashAPI": "bfa6ec873e21a928b96e799e764282e78279f613"
+  "HashAPI": "f1557d3f45aa7185356fafd08dbb7bcdc58eac3c"
  },
  {
   "Title": "N5406-1",
@@ -39935,9 +39935,9 @@
   "PTRES": "234653",
   "UGResponsavel": null,
   "EsferaOrcamentaria": "Orçamento de Seguridade Social",
-  "Valor": 4000000,
+  "Valor": -4000000,
   "AvisoDados": null,
-  "HashAPI": "1d90ce56c49884d835043980335aede3af71a766"
+  "HashAPI": "4a8ff65afe226f1887cb02014b9f8a0dc14d7a7a"
  },
  {
   "Title": "N5687-1",
@@ -39955,9 +39955,9 @@
   "PTRES": "236049",
   "UGResponsavel": "443008",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 17550,
+  "Valor": -17550,
   "AvisoDados": null,
-  "HashAPI": "2b6bf80844ddbaeae10f9cbfbab8f5b0e2caeaf7"
+  "HashAPI": "a541167039e67cdca291370c78034b0e86bb692d"
  },
  {
   "Title": "N5693-1",
@@ -39975,9 +39975,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 11000000,
+  "Valor": -11000000,
   "AvisoDados": null,
-  "HashAPI": "73ffc8a29ea923012aa245452e60e005ef1be6db"
+  "HashAPI": "d16f65770ffcbaf5d5372821af0cca7794dcbd36"
  },
  {
   "Title": "N5695-1",
@@ -39995,9 +39995,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 60000000,
+  "Valor": -60000000,
   "AvisoDados": null,
-  "HashAPI": "a690d8dcf65514a4174022df74ee389bfcd76aa9"
+  "HashAPI": "0c02545f2056c6ef29359397fd095d30c9601c91"
  },
  {
   "Title": "N5696-1",
@@ -40075,9 +40075,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 12000000,
+  "Valor": -12000000,
   "AvisoDados": null,
-  "HashAPI": "a30250b6d1aeb6e2c9de5b2c7dc93a4bfe0de774"
+  "HashAPI": "0581137fe987961986af7cb3b4079a2897a32c27"
  },
  {
   "Title": "N5700-1",
@@ -40115,9 +40115,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 1000000,
+  "Valor": -1000000,
   "AvisoDados": null,
-  "HashAPI": "98f7ca60b55fafa1d5da2f258490d26b567fdde7"
+  "HashAPI": "395b9697dc0788e3ed5f0bb76bf626016c3c3b9c"
  },
  {
   "Title": "N5702-1",
@@ -40135,9 +40135,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 1492712.04,
+  "Valor": -1492712.04,
   "AvisoDados": null,
-  "HashAPI": "1c3bc6401279553a5820cb5b3945954f128dde07"
+  "HashAPI": "5e80f87e61af091845b92610ed59a93ac059294c"
  },
  {
   "Title": "N5703-1",
@@ -40155,9 +40155,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 2507287.96,
+  "Valor": -2507287.96,
   "AvisoDados": null,
-  "HashAPI": "9ac6f8c2c64ad1e20d63ed9a71197fcb8256095d"
+  "HashAPI": "8d835c03d05bbdaf27470b071ac8c71c00701790"
  },
  {
   "Title": "N5705-1",
@@ -40175,9 +40175,9 @@
   "PTRES": "250299",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 32200000,
+  "Valor": -32200000,
   "AvisoDados": null,
-  "HashAPI": "676a0dc3bb0f48f25c41916a6c4a67d0ca6d370e"
+  "HashAPI": "1331b12f13550d23f984236c577cd71d0ab9f09f"
  },
  {
   "Title": "N5715-1",
@@ -40435,9 +40435,9 @@
   "PTRES": "260475",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 5000000,
+  "Valor": -5000000,
   "AvisoDados": null,
-  "HashAPI": "67049d37c204b4c78592eb3075e5fc19df8018d8"
+  "HashAPI": "f566d8aa2f95c69625b3a030f6a9901ebe931a0d"
  },
  {
   "Title": "N5833-1",
@@ -40455,9 +40455,9 @@
   "PTRES": "260475",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 5000000,
+  "Valor": -5000000,
   "AvisoDados": null,
-  "HashAPI": "fa8f8937b054d996999819fa186aa0dd78a570ee"
+  "HashAPI": "b961199f000b7682748269b89c62bc653054ffd2"
  },
  {
   "Title": "N5834-1",
@@ -40475,9 +40475,9 @@
   "PTRES": "260475",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 1900000,
+  "Valor": -1900000,
   "AvisoDados": null,
-  "HashAPI": "8e2932e54ebdef7620403d2acbc640d92877d7a9"
+  "HashAPI": "414614a8d028cfdb81e773e855dcb57c6c00d8f6"
  },
  {
   "Title": "N5835-1",
@@ -40555,9 +40555,9 @@
   "PTRES": "233661",
   "UGResponsavel": "240317",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 42670.57,
+  "Valor": -42670.57,
   "AvisoDados": null,
-  "HashAPI": "f94b7126db43a896b3f4249beead37034edb3ea3"
+  "HashAPI": "171028524f5d017d70aa01ce55c0967b5350fd8d"
  },
  {
   "Title": "N5868-2",
@@ -40575,9 +40575,9 @@
   "PTRES": "233661",
   "UGResponsavel": "240317",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 44456.02,
+  "Valor": -44456.02,
   "AvisoDados": null,
-  "HashAPI": "24b8cee61174260fd8ba67ebbcfd19cfb818070e"
+  "HashAPI": "45edd0014ad06f4b98e9d5acb32a3ed3e504c072"
  },
  {
   "Title": "N5872-1",
@@ -41055,9 +41055,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 5200052.37,
+  "Valor": -5200052.37,
   "AvisoDados": null,
-  "HashAPI": "2c8da2f3a4537a3aab3132401c8ac5e09498b7b0"
+  "HashAPI": "cff5b8a0a3c4f32c2b748193bfcc7c6cc02279f6"
  },
  {
   "Title": "N616-1",
@@ -41095,9 +41095,9 @@
   "PTRES": "260475",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 273800,
+  "Valor": -273800,
   "AvisoDados": null,
-  "HashAPI": "42316c89ea6ac122ce7036e1f2c825f12bc6b23d"
+  "HashAPI": "cfbc53608941e3021a06520da2727790b2cdc9d7"
  },
  {
   "Title": "N6244-1",
@@ -41295,9 +41295,9 @@
   "PTRES": "233858",
   "UGResponsavel": "240317",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 431700,
+  "Valor": -431700,
   "AvisoDados": null,
-  "HashAPI": "33d14b109b8ee06ec39541eddee3e3ec258f600c"
+  "HashAPI": "b066c62a2e16730852c21df844bda3c6a11308e2"
  },
  {
   "Title": "N6286-1",
@@ -41315,9 +41315,9 @@
   "PTRES": "236542",
   "UGResponsavel": "530013",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 20000,
+  "Valor": -20000,
   "AvisoDados": null,
-  "HashAPI": "a1cc17b9806057fb602036877f18597dcbf1f191"
+  "HashAPI": "cd592b7cc0b63f2429d4186816d597c0f3f52130"
  },
  {
   "Title": "N6286-2",
@@ -41335,9 +41335,9 @@
   "PTRES": "236542",
   "UGResponsavel": "530013",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 25000,
+  "Valor": -25000,
   "AvisoDados": null,
-  "HashAPI": "dac16fe0250a6d6b2a33b79279a8a92560d4ba91"
+  "HashAPI": "45a73f87c1b043c0649f3de0267bf70d0249abb3"
  },
  {
   "Title": "N6287-1",
@@ -41815,9 +41815,9 @@
   "PTRES": "260475",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 5000000,
+  "Valor": -5000000,
   "AvisoDados": null,
-  "HashAPI": "28cdedf7f73f0306c9027e28bb86e719aa579473"
+  "HashAPI": "d394746d617995318dc4a8716997481c06963377"
  },
  {
   "Title": "N6495-2",
@@ -41835,9 +41835,9 @@
   "PTRES": "260475",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 5000000,
+  "Valor": -5000000,
   "AvisoDados": null,
-  "HashAPI": "554322943e6fb5efafed1a33b696c655c8a5bef5"
+  "HashAPI": "42403d00a3c85cf4714ad2acd0776059dd5609b1"
  },
  {
   "Title": "N6498-1",
@@ -41855,9 +41855,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 1581685.07,
+  "Valor": -1581685.07,
   "AvisoDados": null,
-  "HashAPI": "2a1e88be9ad575568b6fe9822652687f5be6bd9c"
+  "HashAPI": "110ee2fc8c1a722ffa0abbfafc7e24b4fcd0f52b"
  },
  {
   "Title": "N6500-1",
@@ -41875,9 +41875,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 281105.57,
+  "Valor": -281105.57,
   "AvisoDados": null,
-  "HashAPI": "b1e45f8fe6812680bbee45056b320cf374fa1991"
+  "HashAPI": "06388ec9a328af8a33f6a3e494c563701ddfc7cf"
  },
  {
   "Title": "N6502-1",
@@ -41895,9 +41895,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 241410,
+  "Valor": -241410,
   "AvisoDados": null,
-  "HashAPI": "f456e9a5d8ea302b1cbd8d08d37b57bd98864d4b"
+  "HashAPI": "e0f58d4352a411da45cca67b4932fcb45706fddc"
  },
  {
   "Title": "N6502-2",
@@ -41915,9 +41915,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 55265,
+  "Valor": -55265,
   "AvisoDados": null,
-  "HashAPI": "4d486e7ab00845d1775009595db15b4a416e8bd4"
+  "HashAPI": "b2ef84465018ce6b1d2ea93a5aa23160cd366c97"
  },
  {
   "Title": "N6503-1",
@@ -41935,9 +41935,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 8228.21,
+  "Valor": -8228.21,
   "AvisoDados": null,
-  "HashAPI": "a153e68e951dd1687c1cf8f992cad5c554f8e854"
+  "HashAPI": "731f632e0fecdfc34a30683e0eea652499c1f4db"
  },
  {
   "Title": "N6504-1",
@@ -41955,9 +41955,9 @@
   "PTRES": "236786",
   "UGResponsavel": "580008",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 5942.85,
+  "Valor": -5942.85,
   "AvisoDados": null,
-  "HashAPI": "ba72777a1410ee6d3a391ad773d86c28ccc0332a"
+  "HashAPI": "0b5e8550d41e461bc5aa9d1face3629e1bb76e37"
  },
  {
   "Title": "N6506-1",
@@ -41975,9 +41975,9 @@
   "PTRES": "233679",
   "UGResponsavel": "240318",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 20000,
+  "Valor": -20000,
   "AvisoDados": null,
-  "HashAPI": "f1ca9ef5571dacdf92e9b4df69517cb8eb7213e4"
+  "HashAPI": "0d23d4484acb66265abfe1f75da51e15162d5bc3"
  },
  {
   "Title": "N6508-1",
@@ -42055,9 +42055,9 @@
   "PTRES": "260474",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 0.01,
+  "Valor": -0.01,
   "AvisoDados": null,
-  "HashAPI": "dbf55aa8eb1a4bbb5c89e897d48cff2c23b32dd8"
+  "HashAPI": "0821ba3bb09ad8b5636fd6cdff34fa8372b4cf4a"
  },
  {
   "Title": "N6534-1",
@@ -42075,9 +42075,9 @@
   "PTRES": "250300",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 0.01,
+  "Valor": -0.01,
   "AvisoDados": null,
-  "HashAPI": "4d73f54634932fffb1d295e6e057572ab882712d"
+  "HashAPI": "bd599aaa10704ef035e39096a5154b5f3cd28a21"
  },
  {
   "Title": "N6537-1",
@@ -42095,9 +42095,9 @@
   "PTRES": "250303",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 0.01,
+  "Valor": -0.01,
   "AvisoDados": null,
-  "HashAPI": "b5ece254194a734acd23fa4f8d5255f71fc244fc"
+  "HashAPI": "70ea8d84b720a1705b75f7726c48daf5da58af93"
  },
  {
   "Title": "N6541-1",
@@ -42115,9 +42115,9 @@
   "PTRES": "250299",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 53287.98,
+  "Valor": -53287.98,
   "AvisoDados": null,
-  "HashAPI": "267d08ea18365fac68b3178dcc013c27a7212401"
+  "HashAPI": "ad1f00c2cd271e16ccff0f19b77519827d25e66f"
  },
  {
   "Title": "N6546-1",
@@ -42135,9 +42135,9 @@
   "PTRES": "233672",
   "UGResponsavel": "240318",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 0.14,
+  "Valor": -0.14,
   "AvisoDados": null,
-  "HashAPI": "3f470a7a47a1cd3e4252fb6866df81ad5dcafee1"
+  "HashAPI": "4bdfa68a4420fd3b05e49e6ddf3af2e1248b0a79"
  },
  {
   "Title": "N6572-1",
@@ -42155,9 +42155,9 @@
   "PTRES": "250300",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 558000,
+  "Valor": -558000,
   "AvisoDados": null,
-  "HashAPI": "eb99c6dcd4e62438aa5d76a1089419860a0e81af"
+  "HashAPI": "5414b5ba82f53a890188e846abbb2290527c0f51"
  },
  {
   "Title": "N6575-1",
@@ -42175,9 +42175,9 @@
   "PTRES": "233702",
   "UGResponsavel": "240318",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 322754.97,
+  "Valor": -322754.97,
   "AvisoDados": null,
-  "HashAPI": "c467fe40adb47450d9a400b4b49b7c3637dfa73f"
+  "HashAPI": "3182790b9d65ed508a333a72fc119d494466c77c"
  },
  {
   "Title": "N6592-1",
@@ -42295,9 +42295,9 @@
   "PTRES": "236784",
   "UGResponsavel": "580006",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 119750,
+  "Valor": -119750,
   "AvisoDados": null,
-  "HashAPI": "3dd16f669279aa05bc207ddeb2df047febaca5fd"
+  "HashAPI": "80aa1a0d7926471622d1cc2c49c2c4468ceaf046"
  },
  {
   "Title": "N6770-1",
@@ -42555,9 +42555,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 61340,
+  "Valor": -61340,
   "AvisoDados": null,
-  "HashAPI": "568b0cc34052d0bda9ee5d7ea690a1a9c4d21d63"
+  "HashAPI": "704176730a889070b38de2054007a090fd73fb8f"
  },
  {
   "Title": "N7100-1",
@@ -42695,9 +42695,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 1500,
+  "Valor": -1500,
   "AvisoDados": null,
-  "HashAPI": "327aff6360954bc5ab2c056794c8f3874fa8d0dc"
+  "HashAPI": "12c9a09710bd62ce281a790982b8da570b81d50b"
  },
  {
   "Title": "N7145-1",
@@ -42715,9 +42715,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 2165525.8,
+  "Valor": -2165525.8,
   "AvisoDados": null,
-  "HashAPI": "b986c2178e74637932ad1ea38d7e788bd7601841"
+  "HashAPI": "2e6300b6fe78949b993e40eba5431e5603b82648"
  },
  {
   "Title": "N7147-1",
@@ -42735,9 +42735,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 502065,
+  "Valor": -502065,
   "AvisoDados": null,
-  "HashAPI": "91fadea978e6dc83603e18c9c42cae04d406b81f"
+  "HashAPI": "b0103906caa3a36016cb726750eef005a7519680"
  },
  {
   "Title": "N7149-1",
@@ -42755,9 +42755,9 @@
   "PTRES": "233949",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 2394900,
+  "Valor": -2394900,
   "AvisoDados": null,
-  "HashAPI": "77a0d02dfb5ac467a75277226dfb91fd472e8eb0"
+  "HashAPI": "032a678756c3e3ce48e0d798a7861b9ecb085694"
  },
  {
   "Title": "N7150-1",
@@ -42775,9 +42775,9 @@
   "PTRES": "260475",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 20274,
+  "Valor": -20274,
   "AvisoDados": null,
-  "HashAPI": "0cfadb18713758baf9e318ea9317965da63e0934"
+  "HashAPI": "1d5418379e42059fdf53b441f704f4c33c2cf32a"
  },
  {
   "Title": "N7151-1",
@@ -42795,9 +42795,9 @@
   "PTRES": "260475",
   "UGResponsavel": "364120",
   "EsferaOrcamentaria": "Orçamento Fiscal",
-  "Valor": 7360,
+  "Valor": -7360,
   "AvisoDados": null,
-  "HashAPI": "2a269f6b3c60a1ae6d5cb552314afe9fd9f476e5"
+  "HashAPI": "f1cd9ce7b8c28f53c51223f32a2df032d69535e0"
  },
  {
   "Title": "N7159-1",
