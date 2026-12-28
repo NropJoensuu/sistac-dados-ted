@@ -29,7 +29,7 @@
  },
  {
   "id_plano_acao": 9,
-  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_APROVADO",
   "dt_assinatura_termo": "2022-03-30",
   "tx_numero_ns_termo": "2022NS002011",
   "tx_num_processo_sei": "0110/2022"
@@ -50,7 +50,7 @@
  },
  {
   "id_plano_acao": 24,
-  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_ENVIADO_ANALISE",
   "dt_assinatura_termo": "2022-04-26",
   "tx_numero_ns_termo": "2022NS002370",
   "tx_num_processo_sei": "0133/2022"
@@ -71,7 +71,7 @@
  },
  {
   "id_plano_acao": 32,
-  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_ENVIADO_ANALISE",
   "dt_assinatura_termo": "2022-05-16",
   "tx_numero_ns_termo": "2022NS002958",
   "tx_num_processo_sei": "0119/2022"
@@ -106,7 +106,7 @@
  },
  {
   "id_plano_acao": 48,
-  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_APROVADO",
   "dt_assinatura_termo": "2022-04-01",
   "tx_numero_ns_termo": "2022NS002062",
   "tx_num_processo_sei": "134/2022"
@@ -134,7 +134,7 @@
  },
  {
   "id_plano_acao": 69,
-  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_EM_COMPLEMENTACAO",
   "dt_assinatura_termo": "2022-05-11",
   "tx_numero_ns_termo": "2022NS002854",
   "tx_num_processo_sei": "0128/2022"
@@ -267,7 +267,7 @@
  },
  {
   "id_plano_acao": 285,
-  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_APROVADO",
   "dt_assinatura_termo": "2022-07-01",
   "tx_numero_ns_termo": "2022NS004456",
   "tx_num_processo_sei": "1410/2022"
@@ -316,7 +316,7 @@
  },
  {
   "id_plano_acao": 296,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2022-07-28",
   "tx_numero_ns_termo": "2022NS004616",
   "tx_num_processo_sei": "1445/2022"
@@ -498,14 +498,14 @@
  },
  {
   "id_plano_acao": 434,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2022-02-01",
   "tx_numero_ns_termo": "2022NS000251",
   "tx_num_processo_sei": "01245.003668/2022-12"
  },
  {
   "id_plano_acao": 436,
-  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_APROVADO",
   "dt_assinatura_termo": "2022-08-03",
   "tx_numero_ns_termo": "2022NS004889",
   "tx_num_processo_sei": "1512/2022"
@@ -519,7 +519,7 @@
  },
  {
   "id_plano_acao": 446,
-  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_EM_COMPLEMENTACAO",
   "dt_assinatura_termo": "2022-08-26",
   "tx_numero_ns_termo": "2022NS008004",
   "tx_num_processo_sei": "1517/2022"
@@ -533,14 +533,14 @@
  },
  {
   "id_plano_acao": 477,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2022-08-03",
   "tx_numero_ns_termo": "2022NS000224",
   "tx_num_processo_sei": "01245.008937/2022-37"
  },
  {
   "id_plano_acao": 478,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_APROVADO",
   "dt_assinatura_termo": "2022-08-26",
   "tx_numero_ns_termo": "2022NS008005",
   "tx_num_processo_sei": "1520/2022"
@@ -736,7 +736,7 @@
  },
  {
   "id_plano_acao": 1100,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2023-07-31",
   "tx_numero_ns_termo": "2023NS001339",
   "tx_num_processo_sei": "00350.001235/2023-43"
@@ -897,7 +897,7 @@
  },
  {
   "id_plano_acao": 1834,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2023-12-08",
   "tx_numero_ns_termo": "2023NS000217",
   "tx_num_processo_sei": "19965200256202340"
@@ -932,7 +932,7 @@
  },
  {
   "id_plano_acao": 2131,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2024-02-22",
   "tx_numero_ns_termo": "2024NS003801",
   "tx_num_processo_sei": null
@@ -1002,7 +1002,7 @@
  },
  {
   "id_plano_acao": 2592,
-  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_ENVIADO_ANALISE",
   "dt_assinatura_termo": "2024-04-11",
   "tx_numero_ns_termo": "2024NS001116",
   "tx_num_processo_sei": "01420.100743/2024-86"
@@ -1107,7 +1107,7 @@
  },
  {
   "id_plano_acao": 2816,
-  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_APROVADO",
   "dt_assinatura_termo": "2024-07-01",
   "tx_numero_ns_termo": "2024NS006068",
   "tx_num_processo_sei": null
@@ -1275,7 +1275,7 @@
  },
  {
   "id_plano_acao": 3624,
-  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_APROVADO",
   "dt_assinatura_termo": "2024-11-11",
   "tx_numero_ns_termo": "2024NS006081",
   "tx_num_processo_sei": null
@@ -1310,14 +1310,14 @@
  },
  {
   "id_plano_acao": 3832,
-  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_ENVIADO_ANALISE",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_APROVADO",
   "dt_assinatura_termo": "2024-12-30",
   "tx_numero_ns_termo": "2024NS000362",
   "tx_num_processo_sei": "02000.013502/2024-10"
  },
  {
   "id_plano_acao": 3833,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2024-12-09",
   "tx_numero_ns_termo": "2024NS017962",
   "tx_num_processo_sei": "23477.030076/2024-44"
@@ -1464,14 +1464,14 @@
  },
  {
   "id_plano_acao": 4348,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2025-07-02",
   "tx_numero_ns_termo": "2025NS000095",
   "tx_num_processo_sei": "02000.007559/2025-52"
  },
  {
   "id_plano_acao": 4387,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2025-09-01",
   "tx_numero_ns_termo": "2025NS013830",
   "tx_num_processo_sei": "25380.004590/2024-29"
@@ -1492,14 +1492,14 @@
  },
  {
   "id_plano_acao": 4414,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2025-06-09",
   "tx_numero_ns_termo": "2025NS000503",
   "tx_num_processo_sei": "01245.006583/2025-39"
  },
  {
   "id_plano_acao": 4503,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2025-07-28",
   "tx_numero_ns_termo": "2025NS000536",
   "tx_num_processo_sei": "01245.017508/2024-12"
@@ -1527,7 +1527,7 @@
  },
  {
   "id_plano_acao": 4538,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2025-09-01",
   "tx_numero_ns_termo": "2025NS001861",
   "tx_num_processo_sei": "00100.001789/2024-73"
@@ -1576,7 +1576,7 @@
  },
  {
   "id_plano_acao": 4968,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2025-10-29",
   "tx_numero_ns_termo": "2025NS000734",
   "tx_num_processo_sei": "01245.004768/2025-17"
@@ -1632,14 +1632,14 @@
  },
  {
   "id_plano_acao": 5232,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2025-11-27",
   "tx_numero_ns_termo": "2025NS000768",
   "tx_num_processo_sei": "01245.021828/2025-58"
  },
  {
   "id_plano_acao": 5305,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2025-12-02",
   "tx_numero_ns_termo": "2025NS000775",
   "tx_num_processo_sei": "01245.026237/2025-77"
@@ -1667,7 +1667,7 @@
  },
  {
   "id_plano_acao": 5506,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2025-12-23",
   "tx_numero_ns_termo": "2025NS000874",
   "tx_num_processo_sei": "01245.007256/2025-02"
@@ -1820,6 +1820,13 @@
   "tx_num_processo_sei": "21260.001130/2026-16"
  },
  {
+  "id_plano_acao": 6150,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-09-15",
+  "tx_numero_ns_termo": "2026NS000289",
+  "tx_num_processo_sei": null
+ },
+ {
   "id_plano_acao": 6151,
   "tx_situacao_termo": "EM_EXECUCAO",
   "dt_assinatura_termo": "2026-07-01",
@@ -1832,5 +1839,236 @@
   "dt_assinatura_termo": "2026-06-22",
   "tx_numero_ns_termo": "2026NS000339",
   "tx_num_processo_sei": "01245.007275/2026-10"
+ },
+ {
+  "id_plano_acao": 6305,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-09-01",
+  "tx_numero_ns_termo": "2026NS012098",
+  "tx_num_processo_sei": "25380.000303/2026-73"
+ },
+ {
+  "id_plano_acao": 6308,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-08-24",
+  "tx_numero_ns_termo": "2026NS000489",
+  "tx_num_processo_sei": "01245.006593/2026-55"
+ },
+ {
+  "id_plano_acao": 6388,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-10-01",
+  "tx_numero_ns_termo": "2026NS009476",
+  "tx_num_processo_sei": "REF. Finep 4837/26"
+ },
+ {
+  "id_plano_acao": 6396,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-07-29",
+  "tx_numero_ns_termo": "2026NS002915",
+  "tx_num_processo_sei": "59000.008364/2026-28"
+ },
+ {
+  "id_plano_acao": 6421,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-07-01",
+  "tx_numero_ns_termo": "2026NS000354",
+  "tx_num_processo_sei": "09016.000017/2026-18"
+ },
+ {
+  "id_plano_acao": 6455,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-09-01",
+  "tx_numero_ns_termo": "2026NS008613",
+  "tx_num_processo_sei": "Ref. Finep 3920/26"
+ },
+ {
+  "id_plano_acao": 6465,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-09-01",
+  "tx_numero_ns_termo": "2026NS008612",
+  "tx_num_processo_sei": "Ref. Finep 4148/26"
+ },
+ {
+  "id_plano_acao": 6480,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-08-10",
+  "tx_numero_ns_termo": "2026NS008953",
+  "tx_num_processo_sei": "Ref, Finep 4169/26"
+ },
+ {
+  "id_plano_acao": 6499,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-07-15",
+  "tx_numero_ns_termo": "2026NS000432",
+  "tx_num_processo_sei": "01245.002200/2026-34"
+ },
+ {
+  "id_plano_acao": 6507,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-07-15",
+  "tx_numero_ns_termo": "2026NS000444",
+  "tx_num_processo_sei": "01245.002199/2026-48"
+ },
+ {
+  "id_plano_acao": 6509,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-07-31",
+  "tx_numero_ns_termo": "2026NS000464",
+  "tx_num_processo_sei": "01245.007361/2026-14"
+ },
+ {
+  "id_plano_acao": 6510,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-08-14",
+  "tx_numero_ns_termo": "2026NS000496",
+  "tx_num_processo_sei": "01245.014383/2025-50"
+ },
+ {
+  "id_plano_acao": 6514,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-07-22",
+  "tx_numero_ns_termo": "2026NS000446",
+  "tx_num_processo_sei": "01245.002804/2026-81"
+ },
+ {
+  "id_plano_acao": 6547,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-09-21",
+  "tx_numero_ns_termo": "2026NS009817",
+  "tx_num_processo_sei": "REF. Finep 4487/26"
+ },
+ {
+  "id_plano_acao": 6573,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-09-28",
+  "tx_numero_ns_termo": "2026NS000225",
+  "tx_num_processo_sei": null
+ },
+ {
+  "id_plano_acao": 6579,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-09-08",
+  "tx_numero_ns_termo": "2026NS000520",
+  "tx_num_processo_sei": "01245.009331/2026-42"
+ },
+ {
+  "id_plano_acao": 6619,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-10-01",
+  "tx_numero_ns_termo": "2026NS009821",
+  "tx_num_processo_sei": "REF. Finep 4834/26"
+ },
+ {
+  "id_plano_acao": 6620,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-10-16",
+  "tx_numero_ns_termo": "2026NS009822",
+  "tx_num_processo_sei": "Ref. Finep 4942/26"
+ },
+ {
+  "id_plano_acao": 6630,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-10-01",
+  "tx_numero_ns_termo": "2026NS009820",
+  "tx_num_processo_sei": "REF. Finep 4941/26"
+ },
+ {
+  "id_plano_acao": 6645,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-10-01",
+  "tx_numero_ns_termo": "2026NS009819",
+  "tx_num_processo_sei": "REF. Finep 4944/26"
+ },
+ {
+  "id_plano_acao": 6680,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-10-23",
+  "tx_numero_ns_termo": "2026NS009818",
+  "tx_num_processo_sei": "REF. Finep 4967/26"
+ },
+ {
+  "id_plano_acao": 6802,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-10-29",
+  "tx_numero_ns_termo": "2026NS000598",
+  "tx_num_processo_sei": "01245.006861/2026-39"
+ },
+ {
+  "id_plano_acao": 6806,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-11-04",
+  "tx_numero_ns_termo": "2026NS010914",
+  "tx_num_processo_sei": "Ref. Finep 5293/26"
+ },
+ {
+  "id_plano_acao": 6810,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-11-06",
+  "tx_numero_ns_termo": "2026NS011158",
+  "tx_num_processo_sei": "Ref. Finep 5305/26"
+ },
+ {
+  "id_plano_acao": 6835,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-11-16",
+  "tx_numero_ns_termo": "2026NS000356",
+  "tx_num_processo_sei": "21290.002101/2026-14"
+ },
+ {
+  "id_plano_acao": 6840,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-11-20",
+  "tx_numero_ns_termo": "2026NS011628",
+  "tx_num_processo_sei": "Ref. Finep 5309/26"
+ },
+ {
+  "id_plano_acao": 6845,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-11-12",
+  "tx_numero_ns_termo": "2026NS000662",
+  "tx_num_processo_sei": "01245.005597/2026-16"
+ },
+ {
+  "id_plano_acao": 6868,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-10-29",
+  "tx_numero_ns_termo": "2026NS000687",
+  "tx_num_processo_sei": "01245.004854/2026-01"
+ },
+ {
+  "id_plano_acao": 6908,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-11-25",
+  "tx_numero_ns_termo": "2026NS000741",
+  "tx_num_processo_sei": null
+ },
+ {
+  "id_plano_acao": 6967,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-12-01",
+  "tx_numero_ns_termo": "2026NS000694",
+  "tx_num_processo_sei": "01245.016670/2026-85"
+ },
+ {
+  "id_plano_acao": 6996,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-11-27",
+  "tx_numero_ns_termo": "2026NS000693",
+  "tx_num_processo_sei": "01245.001011/2026-44"
+ },
+ {
+  "id_plano_acao": 6998,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-12-01",
+  "tx_numero_ns_termo": "2026NS000692",
+  "tx_num_processo_sei": "01245.016704/2026-31"
+ },
+ {
+  "id_plano_acao": 7101,
+  "tx_situacao_termo": "EM_EXECUCAO",
+  "dt_assinatura_termo": "2026-12-16",
+  "tx_numero_ns_termo": "2026NS000769",
+  "tx_num_processo_sei": "01245.016421/2026-90"
  }
 ]

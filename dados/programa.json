@@ -1255,7 +1255,7 @@
  {
   "id_programa": 2866,
   "tx_codigo_programa": "03655420240013",
-  "tx_nome_programa": "Programa Ins􀆟tutos Nacionais de Ciência e Tecnologia – INCT – Chamada 2024",
+  "tx_nome_programa": "Programa Institutos Nacionais de Ciência e Tecnologia – INCT – Chamada 2024",
   "unidade_descentralizadora": "Fundo Nacional de Desenvolvimento Científico e Tecnológico",
   "sigla_unidade_descentralizadora": "FNDCT"
  },
@@ -1799,6 +1799,27 @@
   "sigla_unidade_descentralizadora": "MCTI"
  },
  {
+  "id_programa": 5132,
+  "tx_codigo_programa": "26717520260007",
+  "tx_nome_programa": "Emendas Parlamentares nº 37770002​ (Dep Vitor Lippi), nº 41320007 (Dep Tabata) e nº 42650002 (Sen A Marcos Pontes) - OBA.",
+  "unidade_descentralizadora": "Ministério da Ciência, Tecnologia e Inovações",
+  "sigla_unidade_descentralizadora": "MCTI"
+ },
+ {
+  "id_programa": 5133,
+  "tx_codigo_programa": "26717520260008",
+  "tx_nome_programa": "Emenda Parlamentar nº 41320007​​/2026 - Deputada Tabata Amaral - OBMEP",
+  "unidade_descentralizadora": "Ministério da Ciência, Tecnologia e Inovações",
+  "sigla_unidade_descentralizadora": "MCTI"
+ },
+ {
+  "id_programa": 5134,
+  "tx_codigo_programa": "26717520260009",
+  "tx_nome_programa": "Emenda Parlamentar nº 41320007​/2026 - Deputada Tabata Amaral - OBQ",
+  "unidade_descentralizadora": "Ministério da Ciência, Tecnologia e Inovações",
+  "sigla_unidade_descentralizadora": "MCTI"
+ },
+ {
   "id_programa": 5167,
   "tx_codigo_programa": "26717520260015",
   "tx_nome_programa": "Programa Mais Ciência na Escola - implementação, acompanhamento e monitoramento",
@@ -1918,6 +1939,13 @@
   "sigla_unidade_descentralizadora": "SENATP"
  },
  {
+  "id_programa": 5668,
+  "tx_codigo_programa": "00026320260003",
+  "tx_nome_programa": "Programa de Ação Afirmativa para Pessoas Negras - Bolsa-Prêmio de Vocação para a Diplomacia",
+  "unidade_descentralizadora": "Ministério das Relações Exteriores",
+  "sigla_unidade_descentralizadora": "MRE"
+ },
+ {
   "id_programa": 5670,
   "tx_codigo_programa": "26717520260046",
   "tx_nome_programa": "Fomento à Pesquisa e ao Desenvolvimento Científico e Tecnológico",
@@ -1939,10 +1967,164 @@
   "sigla_unidade_descentralizadora": "FNDCT"
  },
  {
+  "id_programa": 5769,
+  "tx_codigo_programa": "26717520260053",
+  "tx_nome_programa": "Unicamp -  Revisar, definir e propor diretrizes para o enquadramento das Instituições Científicas, Tecnológicas e de Inovação (ICTs)",
+  "unidade_descentralizadora": "Ministério da Ciência, Tecnologia e Inovações",
+  "sigla_unidade_descentralizadora": "MCTI"
+ },
+ {
+  "id_programa": 5775,
+  "tx_codigo_programa": "30882320260033",
+  "tx_nome_programa": "Apoio a editais de pesquisa em Igualdade Racial",
+  "unidade_descentralizadora": "Ministério da Igualdade Racial",
+  "sigla_unidade_descentralizadora": "MIR"
+ },
+ {
   "id_programa": 5804,
   "tx_codigo_programa": "04303220260003",
   "tx_nome_programa": " Arqueologia e Educação Patrimonial - CNPq",
   "unidade_descentralizadora": "Secretaria Nacional de Segurança Hídrica",
   "sigla_unidade_descentralizadora": "SNSH-MIDR"
+ },
+ {
+  "id_programa": 5843,
+  "tx_codigo_programa": "03655420260019",
+  "tx_nome_programa": "Plataforma de Cooperação Científica e Tecnológica para a Segurança Alimentar e Nutricional na CPLP",
+  "unidade_descentralizadora": "Fundo Nacional de Desenvolvimento Científico e Tecnológico",
+  "sigla_unidade_descentralizadora": "FNDCT"
+ },
+ {
+  "id_programa": 5844,
+  "tx_codigo_programa": "03655420260020",
+  "tx_nome_programa": "Vulnerabilidades em Eventos Climáticos Extremos",
+  "unidade_descentralizadora": "Fundo Nacional de Desenvolvimento Científico e Tecnológico",
+  "sigla_unidade_descentralizadora": "FNDCT"
+ },
+ {
+  "id_programa": 5866,
+  "tx_codigo_programa": "03655420260021",
+  "tx_nome_programa": "Programa de Cooperação Latino-Americana e Caribenha em Ciência, Tecnologia e Inovação - PROSUL Pepe Mujica em Inteligência Artificial",
+  "unidade_descentralizadora": "Fundo Nacional de Desenvolvimento Científico e Tecnológico",
+  "sigla_unidade_descentralizadora": "FNDCT"
+ },
+ {
+  "id_programa": 5867,
+  "tx_codigo_programa": "03655420260022",
+  "tx_nome_programa": "Programa de Formação de Pesquisadores em Inteligência Artificial (PFP-IA)",
+  "unidade_descentralizadora": "Fundo Nacional de Desenvolvimento Científico e Tecnológico",
+  "sigla_unidade_descentralizadora": "FNDCT"
+ },
+ {
+  "id_programa": 5868,
+  "tx_codigo_programa": "03655420260023",
+  "tx_nome_programa": "Programa de Pesquisa e Desenvolvimento em Inteligência Artificial (PPD-IA)",
+  "unidade_descentralizadora": "Fundo Nacional de Desenvolvimento Científico e Tecnológico",
+  "sigla_unidade_descentralizadora": "FNDCT"
+ },
+ {
+  "id_programa": 5885,
+  "tx_codigo_programa": "26717520260059",
+  "tx_nome_programa": "Apoio à 1ª Chamada para projetos no âmbito da Cooperação Científica e Tecnológica Brasil-França.",
+  "unidade_descentralizadora": "Ministério da Ciência, Tecnologia e Inovações",
+  "sigla_unidade_descentralizadora": "MCTI"
+ },
+ {
+  "id_programa": 5930,
+  "tx_codigo_programa": "27385520260001",
+  "tx_nome_programa": "Programa de Fortalecimento das Capacidades Científicas, Tecnológicas e Institucionais da ANSN",
+  "unidade_descentralizadora": "Autoridade Nacional de Segurança Nuclear",
+  "sigla_unidade_descentralizadora": "ANSN"
+ },
+ {
+  "id_programa": 5932,
+  "tx_codigo_programa": "03655420260028",
+  "tx_nome_programa": "Secom - Pesquisa para desenvolvimento de Infraestrutura de dados e rede científica para Promoção da Integridade da Informação - RETIFICAÇÃO",
+  "unidade_descentralizadora": "Fundo Nacional de Desenvolvimento Científico e Tecnológico",
+  "sigla_unidade_descentralizadora": "FNDCT"
+ },
+ {
+  "id_programa": 5933,
+  "tx_codigo_programa": "26717520260062",
+  "tx_nome_programa": "Apoio financeiro para execução de atividades de gestão, integração, comunicação e difusão do Sistema Nacional de Laboratórios em Nanotecnologias (SisNANO) e do Sistema Nacional de Laboratórios de Fotônica (Sisfóton).",
+  "unidade_descentralizadora": "Ministério da Ciência, Tecnologia e Inovações",
+  "sigla_unidade_descentralizadora": "MCTI"
+ },
+ {
+  "id_programa": 5960,
+  "tx_codigo_programa": "22303020260004",
+  "tx_nome_programa": "Programa de Concessão de bolsas-prêmio destinadas ao custeio de estudos preparatórios ao Concurso de Admissão à Carreira de Diplomata (CACD)",
+  "unidade_descentralizadora": "Secretaria Nacional dos Direitos da Pessoa com Deficiência",
+  "sigla_unidade_descentralizadora": "SNDPD"
+ },
+ {
+  "id_programa": 6035,
+  "tx_codigo_programa": "26717520260066",
+  "tx_nome_programa": "Viabilizar, por meio da cooperação entre as instituições partícipes, a execução, pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico - CNPq, de ações de apoio à participação brasileira na Chamada Pública Conjunta Brasil-Rússia 2026-2028.",
+  "unidade_descentralizadora": "Ministério da Ciência, Tecnologia e Inovações",
+  "sigla_unidade_descentralizadora": "MCTI"
+ },
+ {
+  "id_programa": 6096,
+  "tx_codigo_programa": "26717520260070",
+  "tx_nome_programa": "Apoio a projetos de pesquisa em biodiversidade, voltados ao desenvolvimento científico e tecnológico do País, por meio da seleção de cursos presenciais e híbridos de curta duração, no âmbito do CFBBA",
+  "unidade_descentralizadora": "Ministério da Ciência, Tecnologia e Inovações",
+  "sigla_unidade_descentralizadora": "MCTI"
+ },
+ {
+  "id_programa": 6097,
+  "tx_codigo_programa": "03655420260031",
+  "tx_nome_programa": "Apoio à Iniciativa Amazônia +10",
+  "unidade_descentralizadora": "Fundo Nacional de Desenvolvimento Científico e Tecnológico",
+  "sigla_unidade_descentralizadora": "FNDCT"
+ },
+ {
+  "id_programa": 6099,
+  "tx_codigo_programa": "03655420260033",
+  "tx_nome_programa": "Programa de Cooperação Afro-Brasileira em Ciência e Tecnologia (PROAFRICA) em Inteligência Artificial",
+  "unidade_descentralizadora": "Fundo Nacional de Desenvolvimento Científico e Tecnológico",
+  "sigla_unidade_descentralizadora": "FNDCT"
+ },
+ {
+  "id_programa": 6107,
+  "tx_codigo_programa": "26717520260071",
+  "tx_nome_programa": "Chamada Pública Conjunta Brasil-Rússia 2026-2028",
+  "unidade_descentralizadora": "Ministério da Ciência, Tecnologia e Inovações",
+  "sigla_unidade_descentralizadora": "MCTI"
+ },
+ {
+  "id_programa": 6117,
+  "tx_codigo_programa": "26717520260072",
+  "tx_nome_programa": "Apoio financeiro para a realização da Olimpíada Nacional de Nanotecnologia (ONANO) e ações voltadas à educação científica e popularização da nanotecnologia e da nanociência",
+  "unidade_descentralizadora": "Ministério da Ciência, Tecnologia e Inovações",
+  "sigla_unidade_descentralizadora": "MCTI"
+ },
+ {
+  "id_programa": 6224,
+  "tx_codigo_programa": "26717520260074",
+  "tx_nome_programa": "Fortalecer as capacidades científicas e tecnológicas dos laboratórios integrantes do Sistema Brasileiro de Laboratórios em Hidrogênio (SisH2-MCTI), mediante a concessão de bolsas de pesquisa, desenvolvimento tecnológico e inovação, para a execução de ativ",
+  "unidade_descentralizadora": "Ministério da Ciência, Tecnologia e Inovações",
+  "sigla_unidade_descentralizadora": "MCTI"
+ },
+ {
+  "id_programa": 6285,
+  "tx_codigo_programa": "26717520260077",
+  "tx_nome_programa": "Execução do Programa Futuras Cientistas",
+  "unidade_descentralizadora": "Ministério da Ciência, Tecnologia e Inovações",
+  "sigla_unidade_descentralizadora": "MCTI"
+ },
+ {
+  "id_programa": 6311,
+  "tx_codigo_programa": "26717520260079",
+  "tx_nome_programa": "Contribuição financeira anual do Conselho Nacional de Desenvolvimento Científico e Tecnológico - CNPq à Organização Europeia para a Pesquisa Nuclear - CERN - laboratórios ATLAS, LHCb e CMS",
+  "unidade_descentralizadora": "Ministério da Ciência, Tecnologia e Inovações",
+  "sigla_unidade_descentralizadora": "MCTI"
+ },
+ {
+  "id_programa": 6417,
+  "tx_codigo_programa": "26717520260082",
+  "tx_nome_programa": "Realização da 12ª edição do Encontro do Hotel de Hilbert, em 2027, destinada aos estudantes participantes do Programa de Iniciação Científica Jr. (PIC) da OBMEP",
+  "unidade_descentralizadora": "Ministério da Ciência, Tecnologia e Inovações",
+  "sigla_unidade_descentralizadora": "MCTI"
  }
 ]

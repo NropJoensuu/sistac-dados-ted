@@ -37,3 +37,6 @@ jobs:
             git pull --rebase
             git push
           fi
+      - name: Avisar se a fonte parou de atualizar
+        if: ${{ !cancelled() }}
+        run: python3 scripts/confere_fonte.py
