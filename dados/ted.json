@@ -8662,14 +8662,14 @@
   "DataAssinatura": "2025-12-22",
   "NumeroNSTermo": "2025NS019829",
   "ReferenciaExterna": "23477.029182/2025-66",
-  "ValorPFRecebido": 1535379.0,
-  "QtdPF": 3,
+  "ValorPFRecebido": 2122679.0,
+  "QtdPF": 4,
   "FontesRecurso": "1000A004N1",
-  "DataUltimaPF": "2026-12-01",
+  "DataUltimaPF": "2026-12-28",
   "QtdNC": 0,
   "DataUltimaNC": null,
   "AvisoDados": null,
-  "HashAPI": "5c4c932a534d30ed10b8210f489044e3720f7888"
+  "HashAPI": "d51d4bb5806a62e7218f92c65984b0e10b33417c"
  },
  {
   "Title": "TED 991351/2025",
@@ -9210,10 +9210,10 @@
   "QtdPF": 1,
   "FontesRecurso": "1000A00483",
   "DataUltimaPF": "2026-08-18",
-  "QtdNC": 3,
-  "DataUltimaNC": "2026-11-08",
+  "QtdNC": 4,
+  "DataUltimaNC": "2026-12-28",
   "AvisoDados": null,
-  "HashAPI": "838cae5b32599af269207de400645708fe1e97db"
+  "HashAPI": "e451da5c14c0eba258a93b2086f719d40896f0da"
  },
  {
   "Title": "TED 999789/2026",
@@ -9978,10 +9978,10 @@
   "QtdPF": 0,
   "FontesRecurso": null,
   "DataUltimaPF": null,
-  "QtdNC": 2,
-  "DataUltimaNC": "2026-12-01",
+  "QtdNC": 3,
+  "DataUltimaNC": "2026-12-28",
   "AvisoDados": null,
-  "HashAPI": "bcc77b627882f69329ba24a0f5db8ad0a7a506ce"
+  "HashAPI": "65a4ccd016ee265aca87b7fa3983eab5fd8d28e8"
  },
  {
   "Title": "Plano 6577 (sem número)",
