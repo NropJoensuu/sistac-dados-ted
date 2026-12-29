@@ -47,6 +47,9 @@ CAMPOS_TERMO = [
 # sem ele, repetiriam a chave {id_nota}-{n} das notas até 2025.
 PREFIXO_NC = 'N'
 
+# Operações das notas de 2026 em diante que reduzem o crédito do TED: entram com valor negativo.
+OPERACOES_NEGATIVAS = {'ANULACAO', 'DEVOLUCAO'}
+
 # tx_descricao_nota_nova e tx_observacao_programacao ficam de fora de propósito: são texto
 # livre e trazem nomes de pessoas, e este repositório é público (ADR 0009, critério 2).
 
@@ -321,8 +324,8 @@ def linhas_nc(notas, itens, celulas):
     Uma linha por célula orçamentária das notas de crédito de 2026 em diante (lista TED_NotaCredito).
     Item com detalhamento traz o mesmo valor duas vezes, na célula ORIGEM e na DESTINO: fica a
     DESTINO, que tem a natureza de despesa detalhada. A operação (DESCENTRALIZACAO, DEVOLUCAO ou
-    ANULACAO) ocupa CodigoEvento, porque estas notas não têm evento. A anulação entra com valor
-    negativo, como na ADR 0014; a devolução continua positiva até a COPES definir a regra.
+    ANULACAO) ocupa CodigoEvento, porque estas notas não têm evento. Anulação e devolução entram com valor
+    negativo (ADR 0014 e ADR 0018).
     """
     por_item = {}
     for c in celulas:
@@ -358,7 +361,7 @@ def linhas_nc(notas, itens, celulas):
                 'PTRES': _codigo(c.get('cd_ptres_celula_orcamentaria'), 6),
                 'UGResponsavel': _codigo(c.get('cd_ug_responsavel_celula_orcamentaria'), 6),
                 'EsferaOrcamentaria': (c.get('esfera_orcamentaria_celula') or {}).get('nome_esfera_orcamentaria'),
-                'Valor': -abs(valor) if valor and operacao == 'ANULACAO' else valor,
+                'Valor': -abs(valor) if valor and operacao in OPERACOES_NEGATIVAS else valor,
             }
             reg['AvisoDados'] = '; '.join(avisos) or None
             linhas.append(_com_hash(reg))
