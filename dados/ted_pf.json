@@ -32070,6 +32070,21 @@
   "HashAPI": "08397556a231d5743f3207b0429980680d89077e"
  },
  {
+  "Title": "21995",
+  "IdPlanoAcao": 4183,
+  "NumeroPF": "2026PF018136",
+  "Situacao": "ENVIADA",
+  "DataRecebimento": "2026-12-29",
+  "UGEmitente": "257001",
+  "UGFavorecida": "364102",
+  "Valor": 100000,
+  "FontesRecurso": "1002A004FV",
+  "CategoriaGasto": "C",
+  "SituacaoContabil": "TRF004",
+  "AvisoDados": null,
+  "HashAPI": "e880802227dfa789f4596365b20a527675df9d42"
+ },
+ {
   "Title": "2231",
   "IdPlanoAcao": 138,
   "NumeroPF": "2023PF007044",

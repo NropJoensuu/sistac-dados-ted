@@ -7542,14 +7542,14 @@
   "DataAssinatura": "2025-09-15",
   "NumeroNSTermo": "2025NS155228",
   "ReferenciaExterna": "25000.101458/2025-72",
-  "ValorPFRecebido": null,
-  "QtdPF": 0,
-  "FontesRecurso": null,
-  "DataUltimaPF": null,
+  "ValorPFRecebido": 100000.0,
+  "QtdPF": 1,
+  "FontesRecurso": "1002A004FV",
+  "DataUltimaPF": "2026-12-29",
   "QtdNC": 2,
   "DataUltimaNC": "2026-08-11",
   "AvisoDados": null,
-  "HashAPI": "ff8e2588ed1a76017eabf0aba53532eed5c912fe"
+  "HashAPI": "aea88180806e6e2fd056caa9ef3f9a3864fe861b"
  },
  {
   "Title": "TED 975224/2025",
@@ -8773,7 +8773,7 @@
   "NumeroTED": null,
   "AnoInstrumento": null,
   "Ano": 2026,
-  "SituacaoPlano": "ENVIADO_ANALISE",
+  "SituacaoPlano": "EM_COMPLEMENTACAO",
   "Objeto": "CONHECIMENTO BRASIL - SUPLEMENTAÇÃO DE RECURSOS \n",
   "UnidadeDescentralizada": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
   "ValorBeneficiarioEspecifico": 29280000,
@@ -8783,7 +8783,7 @@
   "VigenciaFim": "2026-07-25",
   "IdProgramaTED": 4946,
   "CodigoProgramaTED": "03655420250024",
-  "NomeProgramaTED": "CONHECIMENTO BRASIL - Suplementação de Recursos",
+  "NomeProgramaTED": "CONHECIMENTO BRASIL - Suplementação de Recursos / RETIFICAÇÃO",
   "UnidadeDescentralizadora": "Fundo Nacional de Desenvolvimento Científico e Tecnológico",
   "SiglaUnidadeDescentralizadora": "FNDCT",
   "SituacaoTermo": null,
@@ -8797,7 +8797,7 @@
   "QtdNC": 0,
   "DataUltimaNC": null,
   "AvisoDados": null,
-  "HashAPI": "521f0549fbe68b53df74694f04a9384fc61b1a39"
+  "HashAPI": "8dba18cda12ba50308b6a3d2c3d1b591b8c55c1c"
  },
  {
   "Title": "TED 992735/2026",
