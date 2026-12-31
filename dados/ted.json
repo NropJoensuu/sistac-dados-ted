@@ -5078,14 +5078,14 @@
   "DataAssinatura": "2023-12-08",
   "NumeroNSTermo": "2023NS003572",
   "ReferenciaExterna": null,
-  "ValorPFRecebido": 6977996.0,
-  "QtdPF": 19,
+  "ValorPFRecebido": 8472053.15,
+  "QtdPF": 21,
   "FontesRecurso": "1000A0034V, 1444000000, 3052000406",
-  "DataUltimaPF": "2026-11-18",
+  "DataUltimaPF": "2026-12-30",
   "QtdNC": 11,
   "DataUltimaNC": "2026-12-02",
   "AvisoDados": null,
-  "HashAPI": "548ef22f7541a37c1b9070c65f397bdb5a27f81f"
+  "HashAPI": "f68ca16f7efa3ed8e63cfa87c2fc940fe3b14b74"
  },
  {
   "Title": "TED 954473/2023",
@@ -5526,14 +5526,14 @@
   "DataAssinatura": "2024-04-19",
   "NumeroNSTermo": "2024NS083571",
   "ReferenciaExterna": "25000.047081/2024-18",
-  "ValorPFRecebido": 67011058.48,
-  "QtdPF": 15,
+  "ValorPFRecebido": 67031324.7,
+  "QtdPF": 16,
   "FontesRecurso": "1001A0035A, 1002A003S5, 3129A004A5",
-  "DataUltimaPF": "2026-12-04",
+  "DataUltimaPF": "2026-12-30",
   "QtdNC": 12,
   "DataUltimaNC": "2026-11-26",
   "AvisoDados": null,
-  "HashAPI": "afa9c7d00411f7a679746e00417a6ef6d22d44a0"
+  "HashAPI": "8724ede08be541ff276456fc42abe862ca1504aa"
  },
  {
   "Title": "TED 959223/2024",
@@ -8502,14 +8502,14 @@
   "DataAssinatura": "2025-12-01",
   "NumeroNSTermo": "2025NS001018",
   "ReferenciaExterna": "01400.034445/2025-18",
-  "ValorPFRecebido": 500000.0,
-  "QtdPF": 1,
+  "ValorPFRecebido": 1000000.0,
+  "QtdPF": 2,
   "FontesRecurso": "1000000000",
-  "DataUltimaPF": "2026-01-26",
+  "DataUltimaPF": "2026-12-30",
   "QtdNC": 1,
   "DataUltimaNC": "2025-12-02",
   "AvisoDados": null,
-  "HashAPI": "e7362d861c8a353d03aba44485060f27cc97b9ac"
+  "HashAPI": "d95d6eb0db1b560e33e24498b7208363b91d180e"
  },
  {
   "Title": "TED 986470/2025",
@@ -9754,10 +9754,10 @@
   "QtdPF": 0,
   "FontesRecurso": null,
   "DataUltimaPF": null,
-  "QtdNC": 1,
-  "DataUltimaNC": "2026-12-22",
+  "QtdNC": 2,
+  "DataUltimaNC": "2026-12-30",
   "AvisoDados": null,
-  "HashAPI": "304ec2e9fb98a18ed237597c89d7e06d079bf530"
+  "HashAPI": "cdb892040f7e4d4d5c1fe7ef8c274b112742bf3b"
  },
  {
   "Title": "TED 7AAFVB/2026",

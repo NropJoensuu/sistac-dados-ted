@@ -43480,6 +43480,26 @@
   "HashAPI": "11e6f9c4964bc7a217cb08468edae3ee0fea6642"
  },
  {
+  "Title": "N7602-1",
+  "IdPlanoAcao": 6480,
+  "IdNota": 7602,
+  "NumeroNC": "2026NC001714",
+  "DataEmissao": "2026-12-30",
+  "SituacaoNC": "ENVIADA",
+  "UGEmitente": "364102",
+  "UGFavorecida": "240901",
+  "CodigoEvento": "DEVOLUCAO",
+  "NaturezaDespesa": "339020 – AUXILIO FINANCEIRO A PESQUISADORES",
+  "FonteRecurso": "1107000000",
+  "PlanoInterno": "20I4T056G26",
+  "PTRES": "260475",
+  "UGResponsavel": "364120",
+  "EsferaOrcamentaria": "Orçamento Fiscal",
+  "Valor": -0.02,
+  "AvisoDados": null,
+  "HashAPI": "ba4ed3169b90c7a7c0fb94b6f267c7c7cb600602"
+ },
+ {
   "Title": "N765-1",
   "IdPlanoAcao": 1539,
   "IdNota": 765,
