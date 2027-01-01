@@ -204,7 +204,7 @@
  },
  {
   "id_plano_acao": 234,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2022-05-31",
   "tx_numero_ns_termo": "2022NS000385",
   "tx_num_processo_sei": "01245.006858/2022-91"
@@ -638,7 +638,7 @@
  },
  {
   "id_plano_acao": 834,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2022-12-01",
   "tx_numero_ns_termo": "2022NS003096",
   "tx_num_processo_sei": "02070.023930/2021-76"
@@ -925,7 +925,7 @@
  },
  {
   "id_plano_acao": 2113,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2023-12-06",
   "tx_numero_ns_termo": "2023NS031694",
   "tx_num_processo_sei": "03607.000216/2023-39"
@@ -1702,7 +1702,7 @@
  },
  {
   "id_plano_acao": 5778,
-  "tx_situacao_termo": "EM_EXECUCAO",
+  "tx_situacao_termo": "CUMPRIMENTO_OBJETO_INICIADO",
   "dt_assinatura_termo": "2026-05-01",
   "tx_numero_ns_termo": "2026NS000001",
   "tx_num_processo_sei": "00135.205339/2026-12"

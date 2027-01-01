@@ -1170,7 +1170,7 @@
   "NomeProgramaTED": "Concessão de bolsas para pós-graduação a nível de mestrado e doutorado  nos temas Computação Quântica, Fotônica Integrada e em Inteligência Artificial. - Processo nº: 01245.006858/2022-91",
   "UnidadeDescentralizadora": "Ministério da Ciência, Tecnologia e Inovações",
   "SiglaUnidadeDescentralizadora": "MCTI",
-  "SituacaoTermo": "EM_EXECUCAO",
+  "SituacaoTermo": "CUMPRIMENTO_OBJETO_INICIADO",
   "DataAssinatura": "2022-05-31",
   "NumeroNSTermo": "2022NS000385",
   "ReferenciaExterna": "01245.006858/2022-91",
@@ -1181,7 +1181,7 @@
   "QtdNC": 2,
   "DataUltimaNC": "2022-07-21",
   "AvisoDados": null,
-  "HashAPI": "00bc9e3decc02c6f93abcb976794ed0364fa89c6"
+  "HashAPI": "a5840fdaec802749e89218ccf16f8a4c3e908b52"
  },
  {
   "Title": "TED 932117/2022",
@@ -3634,7 +3634,7 @@
   "NomeProgramaTED": "Conservação e uso sustentável da biodiversidade",
   "UnidadeDescentralizadora": "Instituto Chico Mendes de Conservação da Biodiversidade",
   "SiglaUnidadeDescentralizadora": "ICMBio",
-  "SituacaoTermo": "EM_EXECUCAO",
+  "SituacaoTermo": "CUMPRIMENTO_OBJETO_INICIADO",
   "DataAssinatura": "2022-12-01",
   "NumeroNSTermo": "2022NS003096",
   "ReferenciaExterna": "02070.023930/2021-76",
@@ -3645,7 +3645,7 @@
   "QtdNC": 5,
   "DataUltimaNC": "2026-04-05",
   "AvisoDados": null,
-  "HashAPI": "8f51b07543b7d27e6365db36a10a6a7f433d7179"
+  "HashAPI": "72423ef0b5351d7fd80f063145610e1f1620e969"
  },
  {
   "Title": "TED 938717/2022",
@@ -5010,7 +5010,7 @@
   "NomeProgramaTED": "Programa de Estudos, Seminários, Publicações e Material Multimídia a partir do Censo Demográfico de 2022, em diversas temáticas",
   "UnidadeDescentralizadora": "Fundação Instituto Brasileiro de Geografia e Estatística",
   "SiglaUnidadeDescentralizadora": "IBGE",
-  "SituacaoTermo": "EM_EXECUCAO",
+  "SituacaoTermo": "CUMPRIMENTO_OBJETO_INICIADO",
   "DataAssinatura": "2023-12-06",
   "NumeroNSTermo": "2023NS031694",
   "ReferenciaExterna": "03607.000216/2023-39",
@@ -5021,7 +5021,7 @@
   "QtdNC": 1,
   "DataUltimaNC": "2023-12-12",
   "AvisoDados": null,
-  "HashAPI": "edfd38bd0e20df55b008f8ec8556e66bd30496cf"
+  "HashAPI": "f59913e34aed1877ccdac9d8a59ece931ae8b7ef"
  },
  {
   "Title": "TED 956046/2024",
@@ -8882,7 +8882,7 @@
   "NomeProgramaTED": "II Prêmio de Incentivo à Pesquisa em Direitos Humanos - Prêmio Pesquisa-DH",
   "UnidadeDescentralizadora": "Secretaria-Executiva",
   "SiglaUnidadeDescentralizadora": "SE",
-  "SituacaoTermo": "EM_EXECUCAO",
+  "SituacaoTermo": "CUMPRIMENTO_OBJETO_INICIADO",
   "DataAssinatura": "2026-05-01",
   "NumeroNSTermo": "2026NS000001",
   "ReferenciaExterna": "00135.205339/2026-12",
@@ -8893,7 +8893,7 @@
   "QtdNC": 2,
   "DataUltimaNC": "2026-06-25",
   "AvisoDados": null,
-  "HashAPI": "a2ecbec6070957242f6a1dc22130c8764afb68d3"
+  "HashAPI": "020ae7da7e062ddff721a4ae6097b9d2ee7c1b73"
  },
  {
   "Title": "TED 994946/2026",
